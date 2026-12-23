@@ -49,7 +49,7 @@ const TOPICS_CONFIG = [
 	{
 	  id: 'css',
 	  title: 'CSS',
-	  icon: 'fa-brands fa-html5',
+	  icon: 'fa-brands fa-css3-alt',
 	  subtopics: [
 		{ name: 'Bootstrap Assignment 1', file: 'topics/css/bootstrap-1.html' },
 		{ name: 'Bootstrap Assignment 2', file: 'topics/css/bootstrap-2.html' },
