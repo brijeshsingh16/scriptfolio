@@ -55,6 +55,7 @@ const TOPICS_CONFIG = [
 		{ name: 'Bootstrap Assignment 2', file: 'topics/css/bootstrap-2.html' },
 		{ name: 'w3-css Assignment 1', file: 'topics/css/w3css-1.html' },
 		{ name: 'w3-css Assignment 2', file: 'topics/css/w3css-2.html' },
+		{ name: 'w3-css Assignment 3', file: 'topics/css/w3css-3.html' }
 	  ]
 	}
 ];
