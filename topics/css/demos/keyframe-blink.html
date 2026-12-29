@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keyframes — Blinking Text Effects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: #f2ece1;
+      color: #332e29;
+    }
+
+    /* 1. Smooth opacity fade blink */
+    @keyframes smoothBlink {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.12; }
+    }
+
+    /* 2. Sharp instant on/off blink */
+    @keyframes hardBlink {
+      0%, 49%   { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    /* 3. Double-pulse alert blink */
+    @keyframes pulseBlink {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      25%      { opacity: 0.25; transform: scale(0.96); }
+      50%      { opacity: 1; transform: scale(1.03); }
+      75%      { opacity: 0.35; transform: scale(0.98); }
+    }
+
+    /* 4. Blinking typing cursor */
+    @keyframes cursorBlink {
+      0%, 49%   { border-right-color: #446852; }
+      50%, 100% { border-right-color: transparent; }
+    }
+
+    .board {
+      width: 100%;
+      max-width: 720px;
+      background: #faf4e8;
+      border: 1px solid #dfd3c0;
+      border-radius: 18px;
+      padding: 28px 26px;
+      box-shadow: 0 12px 30px rgba(51, 46, 41, 0.08);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .sub {
+      text-align: center;
+      font-size: 13px;
+      color: #6b6256;
+      margin-bottom: 24px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .tile {
+      background: #fbf7ef;
+      border: 1px solid #dfd3c0;
+      border-radius: 14px;
+      padding: 22px 16px;
+      text-align: center;
+    }
+
+    .label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      color: #82776a;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      margin-bottom: 12px;
+    }
+
+    .smooth-text {
+      font-size: 22px;
+      font-weight: 800;
+      color: #446852;
+      animation: smoothBlink 1.5s ease-in-out infinite;
+    }
+
+    .hard-text {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 18px;
+      font-weight: 700;
+      color: #b85630;
+      animation: hardBlink 1s steps(1, end) infinite;
+    }
+
+    .pulse-badge {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: #f5e2e0;
+      border: 1px solid #dfb5b2;
+      color: #9e3a37;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      animation: pulseBlink 1.8s ease-in-out infinite;
+    }
+
+    .cursor-text {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 19px;
+      font-weight: 700;
+      color: #332e29;
+      padding-right: 5px;
+      border-right: 3px solid #446852;
+      animation: cursorBlink 0.9s steps(1, end) infinite;
+    }
+
+    @media (max-width: 560px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="board">
+    <h1>CSS @keyframes — Blinking Text</h1>
+    <p class="sub">Four reusable blinking text animations built purely with CSS keyframes.</p>
+
+    <div class="grid">
+      <div class="tile">
+        <div class="label">Smooth Fade Blink</div>
+        <div class="smooth-text">Hello ScriptFolio!</div>
+      </div>
+
+      <div class="tile">
+        <div class="label">Hard Instant Blink</div>
+        <div class="hard-text">● RECORDING</div>
+      </div>
+
+      <div class="tile">
+        <div class="label">Pulse Alert Blink</div>
+        <div class="pulse-badge">★ LIMITED OFFER</div>
+      </div>
+
+      <div class="tile">
+        <div class="label">Terminal Cursor Blink</div>
+        <div class="cursor-text">Coding CSS</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

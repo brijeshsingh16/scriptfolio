@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form 2 — Dark Neon Login Form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background:
+        radial-gradient(circle at 20% 25%, rgba(56, 189, 248, 0.16), transparent 42%),
+        radial-gradient(circle at 80% 75%, rgba(167, 139, 250, 0.18), transparent 42%),
+        #0f1221;
+      color: #e6e9f5;
+    }
+
+    .login-card {
+      width: 100%;
+      max-width: 400px;
+      background: #171b30;
+      border: 1px solid #2b3257;
+      border-radius: 18px;
+      padding: 34px 28px;
+      box-shadow: 0 24px 60px rgba(4, 6, 18, 0.65);
+    }
+
+    .system-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #4ade80;
+      margin-bottom: 18px;
+    }
+
+    .avatar-ring {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+      font-size: 20px;
+      font-weight: 800;
+      color: #f1f5ff;
+      margin-bottom: 14px;
+      box-shadow: 0 8px 22px rgba(124, 58, 237, 0.4);
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: #38bdf8;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: #9aa3c2;
+      margin-bottom: 24px;
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      color: #b7c0de;
+      margin-bottom: 7px;
+      text-transform: uppercase;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #2f3861;
+      background: #101426;
+      color: #edf1ff;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    input::placeholder {
+      color: #5c668b;
+    }
+
+    input[type="email"]:focus,
+    input[type="password"]:focus {
+      border-color: #38bdf8;
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+    }
+
+    .options {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12.5px;
+      color: #9aa3c2;
+      margin: 4px 0 22px;
+    }
+
+    .remember {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+    }
+
+    .remember input {
+      accent-color: #8b5cf6;
+      width: 14px;
+      height: 14px;
+    }
+
+    .options a {
+      color: #7dd3fc;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .options a:hover {
+      text-decoration: underline;
+    }
+
+    .btn-neon {
+      width: 100%;
+      padding: 13px;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #0ea5e9, #8b5cf6);
+      color: #f4f7ff;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      cursor: pointer;
+      transition: filter 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-neon:hover {
+      filter: brightness(1.1);
+      transform: translateY(-1px);
+    }
+
+    .status {
+      display: none;
+      margin-top: 14px;
+      padding: 10px 12px;
+      border-radius: 9px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #7dd3fc;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <form class="login-card" id="loginForm">
+    <div class="system-line">● SYSTEM ONLINE</div>
+    <div class="avatar-ring">SF</div>
+
+    <h1>Member Sign In</h1>
+    <p class="subtitle">Dark-mode member login portal with crisp focus rings, monospace labels, and gradient action button.</p>
+
+    <div class="field">
+      <label for="userEmail">Email</label>
+      <input id="userEmail" type="email" placeholder="coder@scriptfolio.dev" required>
+    </div>
+
+    <div class="field">
+      <label for="userPass">Password</label>
+      <input id="userPass" type="password" placeholder="••••••••" required>
+    </div>
+
+    <div class="options">
+      <label class="remember">
+        <input type="checkbox" checked>
+        <span>Remember me</span>
+      </label>
+      <a href="#">Forgot password?</a>
+    </div>
+
+    <button type="submit" class="btn-neon">Sign In</button>
+    <div class="status" id="loginStatus">ACCESS GRANTED — Welcome back!</div>
+  </form>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('loginStatus').style.display = 'block';
+    });
+  </script>
+</body>
+</html>
