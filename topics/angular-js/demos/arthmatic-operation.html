@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Arthmatic Operation</title>
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    </head>
+    <body ng-app="">
+    <center>
+<h2 align="center">Arithmetic Operations</h2>
+
+
+        Enter First Number:
+        <input type="number" ng-model="a"><br><br>
+
+        Enter Second Number:
+        <input type="number" ng-model="b"><br><br>
+
+        Addition: <span ng-bind="a+b"></span><br>
+        Addition: <span>{{a+b}}</span><br>
+
+        Subtraction: <span ng-bind="a-b"></span><br>
+        Multiplication: <span ng-bind="a*b"></span><br>
+        Division: <span ng-bind="a/b"></span><br>
+        Square of a: <span ng-bind="a*a"></span><br>
+        Square of b: <span ng-bind="b*b"></span><br>
+    </center>
+</body>
+</html>

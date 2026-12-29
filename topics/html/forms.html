@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML — Forms</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="../../images/icon/logo.png">
+  <!-- Dedicated reusable stylesheets -->
+  <link rel="stylesheet" href="../../css/pages/lang-themes.css">
+  <link rel="stylesheet" href="../../css/pages/embed-pages.css">
+</head>
+<body data-lang="html">
+
+  <!-- ==================== PAGE HEADER ==================== -->
+  <header class="page-header">
+    <div class="header-info">
+      <div class="header-title-row">
+        <div class="header-icon-box">
+          <i class="fa-brands fa-html5"></i>
+        </div>
+        <div>
+          <h1>HTML: Forms</h1>
+          <p>Each assignment is split into its own card with live preview on top and CodePen embed directly below.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-meta">
+      <span class="header-badge header-badge--lang">
+        <span class="lang-dot"></span>
+        <span>HTML</span>
+      </span>
+      <span class="header-badge">
+        <i class="fa-solid fa-layer-group"></i>
+        <span id="totalDemosCount">0 Demos</span>
+      </span>
+    </div>
+  </header>
+
+  <!-- ==================== ASSIGNMENTS FEED ==================== -->
+  <main class="demos-container" id="demosContainer">
+
+    <!-- ===================== ASSIGNMENT 1 ===================== -->
+    <article class="demo-card" id="html-forms-1" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 1</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Form Inputs</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-forms-1-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/forms/assignment-1.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be30-fb6e-70f9-aa06-3902cc89405d" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Basic Student Registration Form</h2>
+        <p class="demo-desc" id="html-forms-1-text">Build a clean student registration form with text inputs, date picker, radio buttons, and textarea.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/forms/assignment-1.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: normal (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>M</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--normal" data-size="normal">
+              <iframe
+                class="preview-frame"
+                title="Basic Student Registration Form Live Preview"
+                loading="lazy"
+                src="demos/forms/assignment-1.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be30-fb6e-70f9-aa06-3902cc89405d" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="form-assignment-1" data-version="2" data-default-tab="html" data-slug-hash="LELPyvq" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be30-fb6e-70f9-aa06-3902cc89405d">
+                form-assignment-1</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 2 ===================== -->
+    <article class="demo-card" id="html-forms-2" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 2</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Radio &amp; Select</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-forms-2-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/forms/assignment-2.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be33-4645-7742-b49e-06b5e117ca72" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Extended Registration Form with Categories</h2>
+        <p class="demo-desc" id="html-forms-2-text">Add category selection, handicap status, and dropdown fields to the student registration form.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/forms/assignment-2.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: tall (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>L</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--tall" data-size="tall">
+              <iframe
+                class="preview-frame"
+                title="Extended Registration Form with Categories Live Preview"
+                loading="lazy"
+                src="demos/forms/assignment-2.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be33-4645-7742-b49e-06b5e117ca72" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="form-assignment-2" data-version="2" data-default-tab="html" data-slug-hash="jEwNmom" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be33-4645-7742-b49e-06b5e117ca72">
+                form-assignment-2</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 3 ===================== -->
+    <article class="demo-card" id="html-forms-3" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 3</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Full Form</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-forms-3-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/forms/assignment-3.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be34-c39f-721e-ba26-f85fcc3651d3" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">O Level Course Registration Application</h2>
+        <p class="demo-desc" id="html-forms-3-text">Create a comprehensive NIELIT O Level registration form structured in HTML tables.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/forms/assignment-3.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: tall (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>L</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--tall" data-size="tall">
+              <iframe
+                class="preview-frame"
+                title="O Level Course Registration Application Live Preview"
+                loading="lazy"
+                src="demos/forms/assignment-3.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be34-c39f-721e-ba26-f85fcc3651d3" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="form-assignment-3" data-version="2" data-default-tab="html" data-slug-hash="ZYyzKNv" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be34-c39f-721e-ba26-f85fcc3651d3">
+                form-assignment-3</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 4 ===================== -->
+    <article class="demo-card" id="html-forms-4" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 4</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Full Form</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-forms-4-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/forms/assignment-4.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be36-6cec-7287-8d42-54aac0333340" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Complete Job / General Application Form</h2>
+        <p class="demo-desc" id="html-forms-4-text">Build a multi-section application form covering personal details, address, education, and declarations.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/forms/assignment-4.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: tall (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>L</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--tall" data-size="tall">
+              <iframe
+                class="preview-frame"
+                title="Complete Job / General Application Form Live Preview"
+                loading="lazy"
+                src="demos/forms/assignment-4.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be36-6cec-7287-8d42-54aac0333340" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="form-assignment-4" data-version="2" data-default-tab="html" data-slug-hash="xbrKdNy" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be36-6cec-7287-8d42-54aac0333340">
+                form-assignment-4</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 5 ===================== -->
+    <article class="demo-card" id="html-forms-5" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 5</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Split Form</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-forms-5-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/forms/assignment-5.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be38-16d8-7813-9b7c-def846d58064" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Doctor Appointment Form with Image</h2>
+        <p class="demo-desc" id="html-forms-5-text">Pair a doctor illustration with appointment date, time, query, and appointment type inputs.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/forms/assignment-5.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: tall (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>L</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--tall" data-size="tall">
+              <iframe
+                class="preview-frame"
+                title="Doctor Appointment Form with Image Live Preview"
+                loading="lazy"
+                src="demos/forms/assignment-5.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be38-16d8-7813-9b7c-def846d58064" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="form-assignment-5" data-version="2" data-default-tab="html" data-slug-hash="vEZBmwo" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be38-16d8-7813-9b7c-def846d58064">
+                form-assignment-5</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 6 ===================== -->
+    <article class="demo-card" id="html-forms-6" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 6</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Quiz Form</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-forms-6-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/forms/assignment-6.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be3b-50b4-78a4-a904-159813e2ae5c" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Basic Mathematics Question Paper Form</h2>
+        <p class="demo-desc" id="html-forms-6-text">Format an interactive multiple-choice mathematics question paper using HTML form controls.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/forms/assignment-6.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: tall (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>L</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--tall" data-size="tall">
+              <iframe
+                class="preview-frame"
+                title="Basic Mathematics Question Paper Form Live Preview"
+                loading="lazy"
+                src="demos/forms/assignment-6.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be3b-50b4-78a4-a904-159813e2ae5c" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="form-assignment-6" data-version="2" data-default-tab="html" data-slug-hash="XJgrRLq" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2be3b-50b4-78a4-a904-159813e2ae5c">
+                form-assignment-6</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- Fullscreen Live Preview Modal -->
+  <div class="preview-modal" id="previewModal" onclick="closePreviewModal()">
+    <div class="preview-modal-dialog" onclick="event.stopPropagation()">
+      <div class="preview-modal-header">
+        <div class="preview-modal-title">
+          <i class="fa-solid fa-play" style="color: var(--lang-accent);"></i>
+          <span id="previewModalTitle">Live Preview</span>
+        </div>
+        <button type="button" class="preview-modal-close" onclick="closePreviewModal()" title="Close preview">&times;</button>
+      </div>
+      <iframe
+        id="previewModalFrame"
+        class="preview-modal-frame"
+        title="Fullscreen Live Preview"
+        src="about:blank"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </div>
+
+  <div class="toast" id="toastNotice">
+    <i class="fa-solid fa-check-circle"></i>
+    <span>Copied to clipboard!</span>
+  </div>
+
+  <!-- Dedicated reusable scripts -->
+  <script src="../../js/pages/embed-pages.js"></script>
+  <script src="../../js/pages/codepen-embed.js"></script>
+</body>
+</html>

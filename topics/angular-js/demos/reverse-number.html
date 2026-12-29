@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reverse Number</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-app="myApp">
+    <center>
+<div ng-controller="myCtrl">
+
+    <h2 align="center">Reverse a Number</h2>
+
+    Enter Number:
+    <input type="number" ng-model="num">
+
+    <button ng-click="reverse()">Reverse</button>
+
+    <h3 align="center">Reverse = {{result}}</h3>
+
+</div>
+    </center>
+
+
+<script>
+var app = angular.module("myApp", []);
+
+app.controller("myCtrl", function($scope) {
+
+    $scope.reverse = function() {
+
+        $scope.result = Number(
+            String(Math.abs($scope.num))
+            .split("")
+            .reverse()
+            .join("")
+        );
+
+    };
+
+});
+</script>
+</body>
+</html>

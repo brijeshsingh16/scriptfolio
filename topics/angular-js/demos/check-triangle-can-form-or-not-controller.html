@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+</head>
+<body>
+    <center>
+<div ng-app="myApp" ng-controller="myCtrl">
+
+        <h1 align="center">Check the Triangle Can Be Formed or Not</h1>
+        Enter the 1st side:
+        <input type="number" ng-model="a"><br><br>
+        Enter the 2nd side:
+        <input type="number" ng-model="b"><br><br>
+        Enter the 3rd side:
+        <input type="number" ng-model="c"><br><br>
+
+        <input type="button" value="Check" ng-click="check()">
+
+        <p>Result: {{result}}</p>
+        <p>Type of Triangle: {{type}}</p>
+
+    </div>
+    </center>
+
+
+    <script>
+        var app = angular.module("myApp", []);
+        app.controller("myCtrl", function($scope) {
+            $scope.check = function() {
+
+                if ($scope.a > 0 && $scope.b > 0 && $scope.c > 0) {
+
+                    if (($scope.a + $scope.b > $scope.c) &&
+                        ($scope.b + $scope.c > $scope.a) &&
+                        ($scope.a + $scope.c > $scope.b)) {
+
+                        $scope.result = "Triangle Can Be Formed";
+
+                        if ($scope.a == $scope.b && $scope.b == $scope.c) {
+                            $scope.type = "Equilateral Triangle";
+                        }
+                        else if ($scope.a == $scope.b ||
+                                 $scope.b == $scope.c ||
+                                 $scope.a == $scope.c) {
+                            $scope.type = "Isosceles Triangle";
+                        }
+                        else {
+                            $scope.type = "Scalene Triangle";
+                        }
+
+                    }
+                    else {
+                        $scope.result = "Triangle Cannot Be Formed";
+                        $scope.type = "Not Applicable";
+                    }
+                }
+                else {
+                    $scope.result = "Enter All Valid Sides";
+                    $scope.type = "Not Applicable";
+                }
+            };
+        });
+    </script>
+</body>
+</html>

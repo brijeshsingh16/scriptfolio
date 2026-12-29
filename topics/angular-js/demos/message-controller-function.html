@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AngularJS Example</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+</head>
+
+<body>
+    <center>
+<div ng-app="message-app" ng-controller="app-control">
+        <h2 align="center">Message Controller Function</h2>
+        <p>Message Below :</p> 
+        <p>{{ message }}</p>
+    </div>
+    </center>
+
+
+    <script>
+        var app = angular.module("message-app", []);
+
+        app.controller("app-control", function($scope) {
+            $scope.message = "Testing the controller function in Angular-Js";
+        });
+    </script>
+</body>
+</html>

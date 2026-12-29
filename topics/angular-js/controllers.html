@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AngularJS — Controllers &amp; Logic</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="../../images/icon/logo.png">
+  <!-- Dedicated reusable stylesheets -->
+  <link rel="stylesheet" href="../../css/pages/lang-themes.css">
+  <link rel="stylesheet" href="../../css/pages/embed-pages.css">
+</head>
+<body data-lang="angularjs">
+
+  <!-- ==================== PAGE HEADER ==================== -->
+  <header class="page-header">
+    <div class="header-info">
+      <div class="header-title-row">
+        <div class="header-icon-box">
+          <i class="fa-brands fa-angular"></i>
+        </div>
+        <div>
+          <h1>AngularJS: Controllers &amp; Logic</h1>
+          <p>Isolated live AngularJS controller previews on top, CodePen source code embed directly below.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-meta">
+      <span class="header-badge header-badge--lang">
+        <span class="lang-dot"></span>
+        <span>AngularJS</span>
+      </span>
+      <span class="header-badge">
+        <i class="fa-solid fa-layer-group"></i>
+        <span id="totalDemosCount">0 Demos</span>
+      </span>
+    </div>
+  </header>
+
+  <!-- ==================== DEMOS FEED ==================== -->
+  <main class="demos-container" id="demosContainer">
+
+    <!-- ===================== DEMO 1 ===================== -->
+    <article class="demo-card" id="ng-controllers-1" data-lang="angularjs">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Demo 1</span>
+            <span class="lang-pill"><i class="fa-brands fa-angular"></i> AngularJS</span>
+            <span class="topic-tag">Controller</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('ng-controllers-1-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/message-controller-function.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2c0ee-9e59-7343-99fd-a6ed07ceb008" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Message Controller Function</h2>
+        <p class="demo-desc" id="ng-controllers-1-text">Display a message using an AngularJS module, ng-controller, and a function attached to \.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/message-controller-function.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: compact (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>S</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--compact" data-size="compact">
+              <iframe
+                class="preview-frame"
+                title="Message Controller Function Live Preview"
+                loading="lazy"
+                sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin"
+                src="demos/message-controller-function.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2c0ee-9e59-7343-99fd-a6ed07ceb008" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="angularjs-message-controller-function" data-version="2" data-default-tab="html" data-slug-hash="JoJPrea" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2c0ee-9e59-7343-99fd-a6ed07ceb008">
+                angularjs-message-controller-function</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== DEMO 2 ===================== -->
+    <article class="demo-card" id="ng-controllers-2" data-lang="angularjs">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Demo 2</span>
+            <span class="lang-pill"><i class="fa-brands fa-angular"></i> AngularJS</span>
+            <span class="topic-tag">Controller</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('ng-controllers-2-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/addition-of-two-numbers-controller.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2bfc3-5106-745a-b76c-478eee486f3a" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Addition of Two Numbers (Controller)</h2>
+        <p class="demo-desc" id="ng-controllers-2-text">Add two user-entered numbers inside an AngularJS controller function and display the result.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/addition-of-two-numbers-controller.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: compact (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>S</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--compact" data-size="compact">
+              <iframe
+                class="preview-frame"
+                title="Addition of Two Numbers (Controller) Live Preview"
+                loading="lazy"
+                sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin"
+                src="demos/addition-of-two-numbers-controller.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2bfc3-5106-745a-b76c-478eee486f3a" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="angularjs-addition-of-two-numbers-controller" data-version="2" data-default-tab="html" data-slug-hash="rawBzJO" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2bfc3-5106-745a-b76c-478eee486f3a">
+                angularjs-addition-of-two-numbers-controller</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== DEMO 3 ===================== -->
+    <article class="demo-card" id="ng-controllers-3" data-lang="angularjs">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Demo 3</span>
+            <span class="lang-pill"><i class="fa-brands fa-angular"></i> AngularJS</span>
+            <span class="topic-tag">Condition</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('ng-controllers-3-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/even-odd-using-controller.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2c0e7-e6d5-7d5c-88dd-6c53780ed0f2" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Check Even or Odd (Controller)</h2>
+        <p class="demo-desc" id="ng-controllers-3-text">Determine whether an entered number is even or odd using conditional logic inside an AngularJS controller.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/even-odd-using-controller.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: compact (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>S</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--compact" data-size="compact">
+              <iframe
+                class="preview-frame"
+                title="Check Even or Odd (Controller) Live Preview"
+                loading="lazy"
+                sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin"
+                src="demos/even-odd-using-controller.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2c0e7-e6d5-7d5c-88dd-6c53780ed0f2" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="angularjs-even-odd-using-controller" data-version="2" data-default-tab="html" data-slug-hash="XJgrexZ" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2c0e7-e6d5-7d5c-88dd-6c53780ed0f2">
+                angularjs-even-odd-using-controller</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== DEMO 4 ===================== -->
+    <article class="demo-card" id="ng-controllers-4" data-lang="angularjs">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Demo 4</span>
+            <span class="lang-pill"><i class="fa-brands fa-angular"></i> AngularJS</span>
+            <span class="topic-tag">Condition</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('ng-controllers-4-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/check-num-zero-positive-negative.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2bfd4-0970-7cce-b9e4-2b97889d16f4" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Check Positive, Negative or Zero</h2>
+        <p class="demo-desc" id="ng-controllers-4-text">Classify a number as positive, negative, or zero using an AngularJS controller.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/check-num-zero-positive-negative.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: compact (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>S</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--compact" data-size="compact">
+              <iframe
+                class="preview-frame"
+                title="Check Positive, Negative or Zero Live Preview"
+                loading="lazy"
+                sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin"
+                src="demos/check-num-zero-positive-negative.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2bfd4-0970-7cce-b9e4-2b97889d16f4" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="angularjs-check-num-zero-positive-negative" data-version="2" data-default-tab="html" data-slug-hash="QwgLMmP" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2bfd4-0970-7cce-b9e4-2b97889d16f4">
+                angularjs-check-num-zero-positive-negative</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== DEMO 5 ===================== -->
+    <article class="demo-card" id="ng-controllers-5" data-lang="angularjs">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Demo 5</span>
+            <span class="lang-pill"><i class="fa-brands fa-angular"></i> AngularJS</span>
+            <span class="topic-tag">Comparison</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('ng-controllers-5-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/find-the-largest-of-two-numbers-controller.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2c0eb-80a3-72da-8098-c2100b3ad3fe" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Find the Largest of Two Numbers</h2>
+        <p class="demo-desc" id="ng-controllers-5-text">Compare two numbers in an AngularJS controller and display whichever value is larger.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/find-the-largest-of-two-numbers-controller.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: compact (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>S</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--compact" data-size="compact">
+              <iframe
+                class="preview-frame"
+                title="Find the Largest of Two Numbers Live Preview"
+                loading="lazy"
+                sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin"
+                src="demos/find-the-largest-of-two-numbers-controller.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2c0eb-80a3-72da-8098-c2100b3ad3fe" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="angularjs-find-the-largest-of-two-numbers-controller" data-version="2" data-default-tab="html" data-slug-hash="PwjYJxw" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2c0eb-80a3-72da-8098-c2100b3ad3fe">
+                angularjs-find-the-largest-of-two-numbers-controller</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== DEMO 6 ===================== -->
+    <article class="demo-card" id="ng-controllers-6" data-lang="angularjs">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Demo 6</span>
+            <span class="lang-pill"><i class="fa-brands fa-angular"></i> AngularJS</span>
+            <span class="topic-tag">Geometry</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('ng-controllers-6-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/check-triangle-can-form-or-not-controller.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2bfd5-a2e5-75f2-b527-b1ec717cfcfc" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Check If Triangle Can Be Formed</h2>
+        <p class="demo-desc" id="ng-controllers-6-text">Validate whether three sides or angles can form a valid triangle using AngularJS controller logic.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/check-triangle-can-form-or-not-controller.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: normal (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>M</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--normal" data-size="normal">
+              <iframe
+                class="preview-frame"
+                title="Check If Triangle Can Be Formed Live Preview"
+                loading="lazy"
+                sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin"
+                src="demos/check-triangle-can-form-or-not-controller.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2bfd5-a2e5-75f2-b527-b1ec717cfcfc" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="angularjs-check-triangle-can-form-or-not-controller" data-version="2" data-default-tab="html" data-slug-hash="ZYyzJoY" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2bfd5-a2e5-75f2-b527-b1ec717cfcfc">
+                angularjs-check-triangle-can-form-or-not-controller</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== DEMO 7 ===================== -->
+    <article class="demo-card" id="ng-controllers-7" data-lang="angularjs">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Demo 7</span>
+            <span class="lang-pill"><i class="fa-brands fa-angular"></i> AngularJS</span>
+            <span class="topic-tag">Characters</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('ng-controllers-7-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/check-vowel-consonent.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2bfd6-ff1c-72ed-9b48-0438384fbcb0" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Check Vowel or Consonant</h2>
+        <p class="demo-desc" id="ng-controllers-7-text">Check whether an entered alphabet character is a vowel or a consonant using an AngularJS controller.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/check-vowel-consonent.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: compact (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>S</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--compact" data-size="compact">
+              <iframe
+                class="preview-frame"
+                title="Check Vowel or Consonant Live Preview"
+                loading="lazy"
+                sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin"
+                src="demos/check-vowel-consonent.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2bfd6-ff1c-72ed-9b48-0438384fbcb0" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="angularjs-check-vowel-consonant" data-version="2" data-default-tab="html" data-slug-hash="azwoyGm" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2bfd6-ff1c-72ed-9b48-0438384fbcb0">
+                angularjs-check-vowel-consonant</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== DEMO 8 ===================== -->
+    <article class="demo-card" id="ng-controllers-8" data-lang="angularjs">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Demo 8</span>
+            <span class="lang-pill"><i class="fa-brands fa-angular"></i> AngularJS</span>
+            <span class="topic-tag">Loops</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('ng-controllers-8-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="demos/reverse-number.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open live demo in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Demo</span>
+            </a>
+            <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2c0ef-fb9e-736b-80c2-a5ee3f555761" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open on CodePen">
+              <i class="fa-brands fa-codepen"></i>
+              <span>CodePen ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Reverse a Number</h2>
+        <p class="demo-desc" id="ng-controllers-8-text">Reverse the digits of a given integer using an AngularJS controller function.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">demos/reverse-number.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group ctrl-group--viewport" role="group" aria-label="Preview width">
+                <button type="button" class="ctrl-btn active" onclick="setPreviewViewport(this, 'desktop')" title="Desktop width (100%)"><i class="fa-solid fa-desktop"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'tablet')" title="Tablet width (768px)"><i class="fa-solid fa-tablet-screen-button"></i></button>
+                <button type="button" class="ctrl-btn" onclick="setPreviewViewport(this, 'mobile')" title="Mobile width (390px)"><i class="fa-solid fa-mobile-screen-button"></i></button>
+              </div>
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn ctrl-btn--text" onclick="cyclePreviewHeight(this)" title="Preview height: compact (click to cycle)">
+                  <i class="fa-solid fa-up-down"></i>
+                  <span>S</span>
+                </button>
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap preview-frame-wrap--compact" data-size="compact">
+              <iframe
+                class="preview-frame"
+                title="Reverse a Number Live Preview"
+                loading="lazy"
+                sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin"
+                src="demos/reverse-number.html"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: CodePen Embed -->
+        <section class="embed-section" aria-label="CodePen embed">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> CodePen Pen</span>
+              <span class="embed-provider"><i class="fa-brands fa-codepen"></i> CodePen</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2c0ef-fb9e-736b-80c2-a5ee3f555761" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open Pen</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="embed-container">
+              <p class="codepen" data-height="720" data-pen-title="angularjs-reverse-number" data-version="2" data-default-tab="html" data-slug-hash="wBewrRM" data-user="brijeshsingh16" style="height: 720px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; margin: 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/brijeshsingh16/pen/01a2c0ef-fb9e-736b-80c2-a5ee3f555761">
+                angularjs-reverse-number</a> by Brijesh Singh (<a href="https://codepen.io/brijeshsingh16">@brijeshsingh16</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
+              <script async src="https://public.codepenassets.com/embed/index.js"></script>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- Fullscreen Live Preview Modal -->
+  <div class="preview-modal" id="previewModal" onclick="closePreviewModal()">
+    <div class="preview-modal-dialog" onclick="event.stopPropagation()">
+      <div class="preview-modal-header">
+        <div class="preview-modal-title">
+          <i class="fa-solid fa-play" style="color: var(--lang-accent);"></i>
+          <span id="previewModalTitle">Live Preview</span>
+        </div>
+        <button type="button" class="preview-modal-close" onclick="closePreviewModal()" title="Close preview">&times;</button>
+      </div>
+      <iframe
+        id="previewModalFrame"
+        class="preview-modal-frame"
+        title="Fullscreen Live Preview"
+        sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin"
+        src="about:blank"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </div>
+
+  <div class="toast" id="toastNotice">
+    <i class="fa-solid fa-check-circle"></i>
+    <span>Copied to clipboard!</span>
+  </div>
+
+  <!-- Dedicated reusable scripts -->
+  <script src="../../js/pages/embed-pages.js"></script>
+  <script src="../../js/pages/codepen-embed.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Background Color</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+
+<body ng-app="" ng-init="myColor='#ffffff'"
+      ng-style="{'background-color':myColor}">
+    <center>
+<h2 align="center">Change Background Color</h2>
+
+    Select Color:
+    <input type="color" ng-model="myColor">
+
+    <h3 align="center">Selected Color: {{myColor}}</h3>
+    </center>
+</body>
+</html>

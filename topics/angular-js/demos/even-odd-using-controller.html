@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>        
+    </head>
+    <body>
+    <center>
+<div ng-app="myApp" ng-controller="myCtrl">
+            <h2 align="center">Find Even or Odd Number Using If Else-if Else</h2>
+            Enter Number:
+            <input type="number" ng-model="number">
+            <br><br>
+            Result: {{result}}
+            <br><br>
+            <button ng-click="check()">Check</button>
+        </div>
+    </center>
+
+
+        <script>
+            var app = angular.module('myApp', []);
+            app.controller('myCtrl', function($scope) {
+                $scope.number = 0;
+                $scope.check = function() {
+                    if ($scope.number === 0) {
+                        $scope.result = "Zero";
+                    }
+                    else if ($scope.number % 2 == 0) {
+                        $scope.result = "Even Number";
+                    }
+                    else {
+                        $scope.result = "Odd Number";
+                    }
+                };
+            });
+        </script>
+
+    </body>
+</html>
