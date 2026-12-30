@@ -1,0 +1,120 @@
+/* ============================================================================
+   ScriptFolio — Language Accent Themes (data-lang)
+   Dedicated file for per-language color presets (NO pure #fff or #000).
+
+   Usage:
+     Add data-lang="<name>" on <body> or on an individual <article class="demo-card">.
+
+   To add a future language, append one block below:
+     [data-lang="rust"] {
+       --lang-accent: #8f4f32;
+       --lang-accent-dark: #6d3b24;
+       --lang-accent-bg: #f1e3dc;
+       --lang-accent-border: #d8b9a9;
+     }
+   ============================================================================ */
+
+/* Default fallback (ScriptFolio Sage) */
+:root {
+  --lang-accent: #446852;
+  --lang-accent-dark: #32503e;
+  --lang-accent-bg: #dde7df;
+  --lang-accent-border: #b8ccbe;
+}
+
+[data-lang="python"] {
+  --lang-accent: #446852;
+  --lang-accent-dark: #32503e;
+  --lang-accent-bg: #dde7df;
+  --lang-accent-border: #b8ccbe;
+}
+
+[data-lang="javascript"],
+[data-lang="js"] {
+  --lang-accent: #9a6b16;
+  --lang-accent-dark: #7a5410;
+  --lang-accent-bg: #f4ead2;
+  --lang-accent-border: #dfc996;
+}
+
+[data-lang="angularjs"],
+[data-lang="angular"] {
+  --lang-accent: #a63d3a;
+  --lang-accent-dark: #842e2b;
+  --lang-accent-bg: #f5e2e0;
+  --lang-accent-border: #dfb5b2;
+}
+
+[data-lang="html"] {
+  --lang-accent: #b85630;
+  --lang-accent-dark: #944222;
+  --lang-accent-bg: #f6e4db;
+  --lang-accent-border: #e0bba8;
+}
+
+[data-lang="css"] {
+  --lang-accent: #3a668a;
+  --lang-accent-dark: #2c4f6b;
+  --lang-accent-bg: #dfeaf2;
+  --lang-accent-border: #b5cade;
+}
+
+[data-lang="typescript"],
+[data-lang="ts"] {
+  --lang-accent: #315f87;
+  --lang-accent-dark: #244868;
+  --lang-accent-bg: #dde8f1;
+  --lang-accent-border: #b3c9dc;
+}
+
+[data-lang="react"] {
+  --lang-accent: #2d747d;
+  --lang-accent-dark: #215960;
+  --lang-accent-bg: #dceceb;
+  --lang-accent-border: #b0cfd0;
+}
+
+[data-lang="vue"] {
+  --lang-accent: #3c7a5c;
+  --lang-accent-dark: #2d5e46;
+  --lang-accent-bg: #ddece4;
+  --lang-accent-border: #b3d2c2;
+}
+
+[data-lang="node"],
+[data-lang="nodejs"] {
+  --lang-accent: #4e7342;
+  --lang-accent-dark: #3b5832;
+  --lang-accent-bg: #e1ebd9;
+  --lang-accent-border: #bccfb0;
+}
+
+[data-lang="sql"],
+[data-lang="database"] {
+  --lang-accent: #4d5b85;
+  --lang-accent-dark: #3a4566;
+  --lang-accent-bg: #e1e5f0;
+  --lang-accent-border: #bdc5dc;
+}
+
+[data-lang="java"] {
+  --lang-accent: #9b4f2b;
+  --lang-accent-dark: #7a3c1f;
+  --lang-accent-bg: #f3e3da;
+  --lang-accent-border: #dab9a6;
+}
+
+[data-lang="c"],
+[data-lang="cpp"] {
+  --lang-accent: #4f6272;
+  --lang-accent-dark: #3b4b58;
+  --lang-accent-bg: #e1e6ea;
+  --lang-accent-border: #bcc6cf;
+}
+
+[data-lang="php"] {
+  --lang-accent: #625880;
+  --lang-accent-dark: #4b4363;
+  --lang-accent-bg: #e7e4ef;
+  --lang-accent-border: #c5bed6;
+}
