@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../../../../images/icon/logo.png" />
+    <title>HTML — iframes Assignment 1</title>
+  </head>
+  <body leftmargin="100px" topmargin="80px">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3602.5805310373894!2d81.77936167596255!3d25.452283784126127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399acb5f27431211%3A0x281309a26f237f37!2sPreetam%20Nagar%2C%20MIG%20Preetam%20Nagar%20Colony%2C%20Dhoomanganj%2C%20Prayagraj%2C%20Uttar%20Pradesh%20211011!5e0!3m2!1sen!2sin!4v1792604819884!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  
+<!-- sf-auto-height -->
+<style data-sf-helper>
+  html, body { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  @media (max-width: 900px) {
+    body[leftmargin] { margin: 18px !important; }
+    img { max-width: 100%; height: auto; }
+    td > img[width] { max-width: none; }
+  }
+  @media (max-width: 640px) {
+    body[leftmargin] { margin: 12px !important; }
+  }
+</style>
+<script data-sf-helper>
+(function(){
+  if (window.parent === window) return;
+  var lastH = 0, lastW = window.innerWidth, raf = null;
+  function measure(){
+    var b = document.body, d = document.documentElement;
+    if (!b) return 0;
+    var pm = b.style.minHeight, ph = b.style.height, pdm = d.style.minHeight;
+    b.style.setProperty('min-height', '0', 'important');
+    b.style.setProperty('height', 'auto', 'important');
+    d.style.setProperty('min-height', '0', 'important');
+    var cs = getComputedStyle(b);
+    var margins = (parseFloat(cs.marginTop) || 0) + (parseFloat(cs.marginBottom) || 0);
+    var h = Math.ceil(Math.max(b.getBoundingClientRect().height, b.scrollHeight) + margins);
+    b.style.minHeight = pm;
+    b.style.height = ph;
+    d.style.minHeight = pdm;
+    return h;
+  }
+  function send(force){
+    if (raf) cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(function(){
+      var h = measure();
+      if (h > 0 && (force || Math.abs(h - lastH) > 2)) {
+        lastH = h;
+        window.parent.postMessage({ type: 'sf-preview-height', height: h }, '*');
+      }
+    });
+  }
+  window.addEventListener('load', function(){ send(true); setTimeout(function(){ send(false); }, 250); setTimeout(function(){ send(false); }, 800); });
+  window.addEventListener('resize', function(){
+    if (window.innerWidth !== lastW) {
+      lastW = window.innerWidth;
+      send(true);
+    }
+  });
+  window.addEventListener('message', function(e){ if (e.data && e.data.type === 'sf-request-height') send(true); });
+  if (document.body && 'MutationObserver' in window) {
+    new MutationObserver(function(){ send(false); }).observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
+  // Re-measure cleanly after interactive button clicks / inputs (JS & AngularJS demos)
+  document.addEventListener('click', function(){ setTimeout(function(){ send(false); }, 60); }, true);
+  document.addEventListener('input', function(){ setTimeout(function(){ send(false); }, 60); }, true);
+  setTimeout(function(){ send(true); }, 60);
+})();
+</script>
+<!-- /sf-auto-height -->
+</body>
+</html>

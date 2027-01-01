@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D3D6C7BB8M"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-D3D6C7BB8M');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS — Keyframes</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="../../images/icon/logo.png">
+  <!-- Dedicated reusable stylesheets -->
+  <link rel="stylesheet" href="../../css/preview/lang-themes.css">
+  <link rel="stylesheet" href="../../css/preview/preview-pages.css">
+  <link rel="stylesheet" href="../../css/preview/code-viewer.css">
+</head>
+<body data-lang="css">
+
+  <!-- ==================== PAGE HEADER ==================== -->
+  <header class="page-header">
+    <div class="header-info">
+      <div class="header-title-row">
+        <div class="header-icon-box">
+          <i class="fa-brands fa-css3-alt"></i>
+        </div>
+        <div>
+          <h1>CSS: Keyframe Animations</h1>
+          <p>Blinking text and animated text color change demos using CSS <code>@keyframes</code>, with built-in source code directly below.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-meta">
+      <span class="header-badge header-badge--lang">
+        <span class="lang-dot"></span>
+        <span>CSS</span>
+      </span>
+      <span class="header-badge">
+        <i class="fa-solid fa-layer-group"></i>
+        <span id="totalDemosCount">0 Solutions</span>
+      </span>
+    </div>
+  </header>
+
+  <!-- ==================== DEMOS FEED ==================== -->
+  <main class="demos-container" id="demosContainer">
+
+    <!-- ===================== KEYFRAME DEMO 1 ===================== -->
+    <article class="demo-card" id="css-keyframe-blink" data-lang="css">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Solution 1</span>
+            <span class="lang-pill"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+            <span class="topic-tag">@keyframes</span>
+            <span class="topic-tag">Blink Text</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('css-kf-1-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/keyframe-blink.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Blinking Text Effects</h2>
+        <p class="demo-desc" id="css-kf-1-text">Four CSS <code>@keyframes</code> blinking text animations: smooth fade blink, hard instant blink, pulse alert badge, and terminal cursor blink.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/keyframe-blink.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe class="preview-frame" title="Blinking Text Effects Live Preview" loading="lazy" src="solutions/keyframe-blink.html" allowfullscreen scrolling="auto"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/keyframe-blink.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/keyframe-blink.html" data-code-lang="css"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;title&gt;Keyframes — Blinking Text Effects&lt;/title&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+  &lt;link href=&quot;https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@500;700;800&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+  &lt;style&gt;
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px;
+      font-family: &#39;Plus Jakarta Sans&#39;, system-ui, sans-serif;
+      background: #f2ece1;
+      color: #332e29;
+    }
+
+    /* 1. Smooth opacity fade blink */
+    @keyframes smoothBlink {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.12; }
+    }
+
+    /* 2. Sharp instant on/off blink */
+    @keyframes hardBlink {
+      0%, 49%   { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    /* 3. Double-pulse alert blink */
+    @keyframes pulseBlink {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      25%      { opacity: 0.25; transform: scale(0.96); }
+      50%      { opacity: 1; transform: scale(1.03); }
+      75%      { opacity: 0.35; transform: scale(0.98); }
+    }
+
+    /* 4. Blinking typing cursor */
+    @keyframes cursorBlink {
+      0%, 49%   { border-right-color: #446852; }
+      50%, 100% { border-right-color: transparent; }
+    }
+
+    .board {
+      width: 100%;
+      max-width: 720px;
+      background: #faf4e8;
+      border: 1px solid #dfd3c0;
+      border-radius: 18px;
+      padding: 28px 26px;
+      box-shadow: 0 12px 30px rgba(51, 46, 41, 0.08);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .sub {
+      text-align: center;
+      font-size: 13px;
+      color: #6b6256;
+      margin-bottom: 24px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .tile {
+      background: #fbf7ef;
+      border: 1px solid #dfd3c0;
+      border-radius: 14px;
+      padding: 22px 16px;
+      text-align: center;
+    }
+
+    .label {
+      font-family: &#39;JetBrains Mono&#39;, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      color: #82776a;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      margin-bottom: 12px;
+    }
+
+    .smooth-text {
+      font-size: 22px;
+      font-weight: 800;
+      color: #446852;
+      animation: smoothBlink 1.5s ease-in-out infinite;
+    }
+
+    .hard-text {
+      font-family: &#39;JetBrains Mono&#39;, monospace;
+      font-size: 18px;
+      font-weight: 700;
+      color: #b85630;
+      animation: hardBlink 1s steps(1, end) infinite;
+    }
+
+    .pulse-badge {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: #f5e2e0;
+      border: 1px solid #dfb5b2;
+      color: #9e3a37;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      animation: pulseBlink 1.8s ease-in-out infinite;
+    }
+
+    .cursor-text {
+      display: inline-block;
+      font-family: &#39;JetBrains Mono&#39;, monospace;
+      font-size: 19px;
+      font-weight: 700;
+      color: #332e29;
+      padding-right: 5px;
+      border-right: 3px solid #446852;
+      animation: cursorBlink 0.9s steps(1, end) infinite;
+    }
+
+    @media (max-width: 560px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class=&quot;board&quot;&gt;
+    &lt;h1&gt;CSS @keyframes — Blinking Text&lt;/h1&gt;
+    &lt;p class=&quot;sub&quot;&gt;Four reusable blinking text animations built purely with CSS keyframes.&lt;/p&gt;
+
+    &lt;div class=&quot;grid&quot;&gt;
+      &lt;div class=&quot;tile&quot;&gt;
+        &lt;div class=&quot;label&quot;&gt;Smooth Fade Blink&lt;/div&gt;
+        &lt;div class=&quot;smooth-text&quot;&gt;Hello ScriptFolio!&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;tile&quot;&gt;
+        &lt;div class=&quot;label&quot;&gt;Hard Instant Blink&lt;/div&gt;
+        &lt;div class=&quot;hard-text&quot;&gt;● RECORDING&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;tile&quot;&gt;
+        &lt;div class=&quot;label&quot;&gt;Pulse Alert Blink&lt;/div&gt;
+        &lt;div class=&quot;pulse-badge&quot;&gt;★ LIMITED OFFER&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;tile&quot;&gt;
+        &lt;div class=&quot;label&quot;&gt;Terminal Cursor Blink&lt;/div&gt;
+        &lt;div class=&quot;cursor-text&quot;&gt;Coding CSS&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== KEYFRAME DEMO 2 ===================== -->
+    <article class="demo-card" id="css-keyframe-color" data-lang="css">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Solution 2</span>
+            <span class="lang-pill"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+            <span class="topic-tag">@keyframes</span>
+            <span class="topic-tag">Text Color Change</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('css-kf-2-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/keyframe-color-change.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Text Color Change Effects</h2>
+        <p class="demo-desc" id="css-kf-2-text">Smooth warm color cycle, glowing neon color shift, animated gradient text flow, and a combined blink + color change animation.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/keyframe-color-change.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe class="preview-frame" title="Text Color Change Effects Live Preview" loading="lazy" src="solutions/keyframe-color-change.html" allowfullscreen scrolling="auto"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/keyframe-color-change.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/keyframe-color-change.html" data-code-lang="css"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;title&gt;Keyframes — Text Color Change Effects&lt;/title&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+  &lt;link href=&quot;https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@500;700;800&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+  &lt;style&gt;
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px;
+      font-family: &#39;Plus Jakarta Sans&#39;, system-ui, sans-serif;
+      background: #f2ece1;
+      color: #332e29;
+    }
+
+    /* 1. Warm earthy color cycle */
+    @keyframes warmShift {
+      0%   { color: #b85630; }
+      25%  { color: #9a6b16; }
+      50%  { color: #446852; }
+      75%  { color: #3a668a; }
+      100% { color: #b85630; }
+    }
+
+    /* 2. Neon glowing color cycle */
+    @keyframes neonShift {
+      0%   { color: #38bdf8; text-shadow: 0 0 14px rgba(56, 189, 248, 0.55); }
+      33%  { color: #a78bfa; text-shadow: 0 0 14px rgba(167, 139, 250, 0.55); }
+      66%  { color: #f472b6; text-shadow: 0 0 14px rgba(244, 114, 182, 0.55); }
+      100% { color: #38bdf8; text-shadow: 0 0 14px rgba(56, 189, 248, 0.55); }
+    }
+
+    /* 3. Moving gradient text color */
+    @keyframes gradientFlow {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* 4. Combined blink + color change */
+    @keyframes blinkAndColor {
+      0%   { color: #1d4ed8; opacity: 1; }
+      25%  { color: #be123c; opacity: 0.25; }
+      50%  { color: #047857; opacity: 1; }
+      75%  { color: #c2410c; opacity: 0.25; }
+      100% { color: #1d4ed8; opacity: 1; }
+    }
+
+    .board {
+      width: 100%;
+      max-width: 720px;
+      background: #faf4e8;
+      border: 1px solid #dfd3c0;
+      border-radius: 18px;
+      padding: 28px 26px;
+      box-shadow: 0 12px 30px rgba(51, 46, 41, 0.08);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .sub {
+      text-align: center;
+      font-size: 13px;
+      color: #6b6256;
+      margin-bottom: 24px;
+    }
+
+    .stack {
+      display: grid;
+      gap: 14px;
+    }
+
+    .panel {
+      background: #fbf7ef;
+      border: 1px solid #dfd3c0;
+      border-radius: 14px;
+      padding: 20px 18px;
+      text-align: center;
+    }
+
+    .panel--dark {
+      background: #171b30;
+      border-color: #2b3257;
+    }
+
+    .label {
+      font-family: &#39;JetBrains Mono&#39;, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      color: #82776a;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      margin-bottom: 8px;
+    }
+
+    .panel--dark .label {
+      color: #9aa3c2;
+    }
+
+    .warm-demo {
+      font-size: 26px;
+      font-weight: 800;
+      animation: warmShift 4.5s ease-in-out infinite;
+    }
+
+    .neon-demo {
+      font-size: 26px;
+      font-weight: 800;
+      animation: neonShift 4s ease-in-out infinite;
+    }
+
+    .gradient-demo {
+      font-size: 26px;
+      font-weight: 800;
+      background: linear-gradient(90deg, #b85630, #9a6b16, #446852, #3a668a, #b85630);
+      background-size: 300% 300%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: gradientFlow 5s ease infinite;
+    }
+
+    .combo-demo {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      animation: blinkAndColor 3.6s ease-in-out infinite;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class=&quot;board&quot;&gt;
+    &lt;h1&gt;CSS @keyframes — Text Color Change&lt;/h1&gt;
+    &lt;p class=&quot;sub&quot;&gt;Smooth color cycling, neon glow shifts, animated gradient text, and a combined blink + color animation.&lt;/p&gt;
+
+    &lt;div class=&quot;stack&quot;&gt;
+      &lt;div class=&quot;panel&quot;&gt;
+        &lt;div class=&quot;label&quot;&gt;Warm Color Cycle&lt;/div&gt;
+        &lt;div class=&quot;warm-demo&quot;&gt;ScriptFolio CSS Animations&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;panel panel--dark&quot;&gt;
+        &lt;div class=&quot;label&quot;&gt;Neon Glow Color Shift&lt;/div&gt;
+        &lt;div class=&quot;neon-demo&quot;&gt;Glowing Rainbow Text&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;panel&quot;&gt;
+        &lt;div class=&quot;label&quot;&gt;Animated Gradient Text&lt;/div&gt;
+        &lt;div class=&quot;gradient-demo&quot;&gt;Flowing Multi-Color Headline&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;panel&quot;&gt;
+        &lt;div class=&quot;label&quot;&gt;Blink + Color Change Combined&lt;/div&gt;
+        &lt;div class=&quot;combo-demo&quot;&gt;★ Watch This Text Blink &amp;amp; Shift ★&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+  </main>
+
+  <div class="preview-modal" id="previewModal" onclick="closePreviewModal()">
+    <div class="preview-modal-dialog" onclick="event.stopPropagation()">
+      <div class="preview-modal-header">
+        <div class="preview-modal-title">
+          <i class="fa-solid fa-play" style="color: var(--lang-accent);"></i>
+          <span id="previewModalTitle">Live Preview</span>
+        </div>
+        <button type="button" class="preview-modal-close" onclick="closePreviewModal()" title="Close preview">&times;</button>
+      </div>
+      <iframe id="previewModalFrame" class="preview-modal-frame" title="Fullscreen Live Preview" src="about:blank" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="toast" id="toastNotice">
+    <i class="fa-solid fa-check-circle"></i>
+    <span>Copied to clipboard!</span>
+  </div>
+
+  <script src="../../js/preview/preview-pages.js"></script>
+  <script src="../../js/preview/code-viewer.js"></script>
+</body>
+</html>

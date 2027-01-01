@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D3D6C7BB8M"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-D3D6C7BB8M');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML — Tables</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="../../images/icon/logo.png">
+  <!-- Dedicated reusable stylesheets -->
+  <link rel="stylesheet" href="../../css/preview/lang-themes.css">
+  <link rel="stylesheet" href="../../css/preview/preview-pages.css">
+  <link rel="stylesheet" href="../../css/preview/code-viewer.css">
+</head>
+<body data-lang="html">
+
+  <!-- ==================== PAGE HEADER ==================== -->
+  <header class="page-header">
+    <div class="header-info">
+      <div class="header-title-row">
+        <div class="header-icon-box">
+          <i class="fa-brands fa-html5"></i>
+        </div>
+        <div>
+          <h1>HTML: Tables</h1>
+          <p>Each assignment is split into its own card with live preview on top and source embed directly below.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-meta">
+      <span class="header-badge header-badge--lang">
+        <span class="lang-dot"></span>
+        <span>HTML</span>
+      </span>
+      <span class="header-badge">
+        <i class="fa-solid fa-layer-group"></i>
+        <span id="totalDemosCount">0 Solutions</span>
+      </span>
+    </div>
+  </header>
+
+  <!-- ==================== ASSIGNMENTS FEED ==================== -->
+  <main class="demos-container" id="demosContainer">
+
+    <!-- ===================== ASSIGNMENT 1 ===================== -->
+    <article class="demo-card" id="html-tables-1" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 1</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Basic Table</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-tables-1-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/tables/assignment-1.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Basic Course Details Table</h2>
+        <p class="demo-desc" id="html-tables-1-text">Create a styled course fee table with colored header row, borders, cellpadding, cellspacing, and superscript.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/tables/assignment-1.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe
+                class="preview-frame"
+                title="Basic Course Details Table Live Preview"
+                loading="lazy"
+                src="solutions/tables/assignment-1.html"
+                allowfullscreen scrolling="auto"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: Source Code Viewer -->
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/tables/assignment-1.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/tables/assignment-1.html" data-code-lang="html"><textarea class="sf-source" hidden>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;HTML — tables Assignment 1&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body leftmargin=&quot;100px&quot; topmargin=&quot;80px&quot;&gt;
+&lt;center&gt;&lt;h4&gt;Basic Course&lt;/h4&gt;&lt;/center&gt;
+		&lt;table border=&quot;1&quot; align=&quot;center&quot; width=&quot;60%&quot; cellpadding=&quot;10px&quot; cellspacing=&quot;3px&quot; bgcolor=&quot;pink&quot; bordercolor=&quot;green&quot;&gt;			
+			&lt;tr bgcolor=&quot;maroon&quot;&gt;			
+				&lt;th&gt;Sr. No&lt;/th&gt;
+				&lt;th&gt;Course Name&lt;/th&gt;
+				&lt;th&gt;Fees&lt;/th&gt;
+				&lt;th&gt;Duration&lt;/th&gt;
+				&lt;th&gt;Eligibility&lt;/th&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;1&lt;/td&gt;
+				&lt;td&gt;CCC - Course on Computer Concept&lt;/td&gt;
+				&lt;td&gt; &amp;#8377; 4000&lt;/td&gt;
+				&lt;td&gt;3 Months&lt;/td&gt;
+				&lt;td&gt;10&lt;sup&gt;th&lt;/sup&gt;&lt;/td&gt;
+				
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;2&lt;/td&gt;
+				&lt;td&gt;CCA - Course on Computer Application&lt;/td&gt;
+				&lt;td&gt; &amp;#8377; 3000&lt;/td&gt;
+				&lt;td&gt;3 Months&lt;/td&gt;
+				&lt;td&gt;10&lt;sup&gt;th&lt;/sup&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;3&lt;/td&gt;
+				&lt;td&gt;Tally&lt;/td&gt;
+				&lt;td&gt; &amp;#8377; 4000&lt;/td&gt;
+				&lt;td&gt;3 Months&lt;/td&gt;
+				&lt;td&gt;10&lt;sup&gt;th&lt;/sup&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;4&lt;/td&gt;
+				&lt;td&gt;O Level&lt;/td&gt;
+				&lt;td&gt; &amp;#8377; 20,000&lt;/td&gt;
+				&lt;td&gt;1 Year&lt;/td&gt;
+				&lt;td&gt;12&lt;sup&gt;th&lt;/sup&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+		&lt;/table&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 2 ===================== -->
+    <article class="demo-card" id="html-tables-2" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 2</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">bgcolor</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-tables-2-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/tables/assignment-2.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">HTML Color Names &amp; Sample Swatches</h2>
+        <p class="demo-desc" id="html-tables-2-text">Display color names, hex codes, and visual sample cells using bgcolor attributes.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/tables/assignment-2.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe
+                class="preview-frame"
+                title="HTML Color Names &amp; Sample Swatches Live Preview"
+                loading="lazy"
+                src="solutions/tables/assignment-2.html"
+                allowfullscreen scrolling="auto"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: Source Code Viewer -->
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/tables/assignment-2.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/tables/assignment-2.html" data-code-lang="html"><textarea class="sf-source" hidden>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;HTML — tables Assignment 2&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body leftmargin=&quot;100px&quot; topmargin=&quot;80px&quot;&gt;
+&lt;table border=&quot;1&quot; cellpadding=&quot;10&quot; cellspacing=&quot;0&quot; align=&quot;center&quot;&gt;
+			&lt;tr&gt;
+				&lt;th&gt;Color Name&lt;/th&gt;
+				&lt;th&gt;Color Code&lt;/th&gt;
+				&lt;th&gt;Sample Color&lt;/th&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Red&lt;/td&gt;
+				&lt;td&gt;#FF0000&lt;/td&gt;
+				&lt;td bgcolor=&quot;#FF0000&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Green&lt;/td&gt;
+				&lt;td&gt;#00FF00&lt;/td&gt;
+				&lt;td bgcolor=&quot;#00FF00&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Blue&lt;/td&gt;
+				&lt;td&gt;#0000FF&lt;/td&gt;
+				&lt;td bgcolor=&quot;#0000FF&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Yellow&lt;/td&gt;
+				&lt;td&gt;#FFFF00&lt;/td&gt;
+				&lt;td bgcolor=&quot;#FFFF00&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Orange&lt;/td&gt;
+				&lt;td&gt;#FFA500&lt;/td&gt;
+				&lt;td bgcolor=&quot;#FFA500&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Purple&lt;/td&gt;
+				&lt;td&gt;#800080&lt;/td&gt;
+				&lt;td bgcolor=&quot;#800080&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Pink&lt;/td&gt;
+				&lt;td&gt;#FFC0CB&lt;/td&gt;
+				&lt;td bgcolor=&quot;#FFC0CB&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Brown&lt;/td&gt;
+				&lt;td&gt;#A52A2A&lt;/td&gt;
+				&lt;td bgcolor=&quot;#A52A2A&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Gray&lt;/td&gt;
+				&lt;td&gt;#808080&lt;/td&gt;
+				&lt;td bgcolor=&quot;#808080&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Black&lt;/td&gt;
+				&lt;td&gt;#000000&lt;/td&gt;
+				&lt;td bgcolor=&quot;#000000&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;White&lt;/td&gt;
+				&lt;td&gt;#FFFFFF&lt;/td&gt;
+				&lt;td bgcolor=&quot;#FFFFFF&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Light Blue&lt;/td&gt;
+				&lt;td&gt;#ADD8E6&lt;/td&gt;
+				&lt;td bgcolor=&quot;#ADD8E6&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Dark Green&lt;/td&gt;
+				&lt;td&gt;#006400&lt;/td&gt;
+				&lt;td bgcolor=&quot;#006400&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Violet&lt;/td&gt;
+				&lt;td&gt;#EE82EE&lt;/td&gt;
+				&lt;td bgcolor=&quot;#EE82EE&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Indigo&lt;/td&gt;
+				&lt;td&gt;#4B0082&lt;/td&gt;
+				&lt;td bgcolor=&quot;#4B0082&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Gold&lt;/td&gt;
+				&lt;td&gt;#FFD700&lt;/td&gt;
+				&lt;td bgcolor=&quot;#FFD700&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Silver&lt;/td&gt;
+				&lt;td&gt;#C0C0C0&lt;/td&gt;
+				&lt;td bgcolor=&quot;#C0C0C0&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Teal&lt;/td&gt;
+				&lt;td&gt;#008080&lt;/td&gt;
+				&lt;td bgcolor=&quot;#008080&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Crimson&lt;/td&gt;
+				&lt;td&gt;#DC143C&lt;/td&gt;
+				&lt;td bgcolor=&quot;#DC143C&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Magenta&lt;/td&gt;
+				&lt;td&gt;#FF00FF&lt;/td&gt;
+				&lt;td bgcolor=&quot;#FF00FF&quot;&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+		&lt;/table&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 3 ===================== -->
+    <article class="demo-card" id="html-tables-3" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 3</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Spanning</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-tables-3-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/tables/assignment-3.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">School Time Table (rowspan &amp; colspan)</h2>
+        <p class="demo-desc" id="html-tables-3-text">Build a weekly school timetable spanning Hours and Lunch cells cleanly with HTML table attributes.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/tables/assignment-3.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe
+                class="preview-frame"
+                title="School Time Table (rowspan &amp; colspan) Live Preview"
+                loading="lazy"
+                src="solutions/tables/assignment-3.html"
+                allowfullscreen scrolling="auto"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: Source Code Viewer -->
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/tables/assignment-3.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/tables/assignment-3.html" data-code-lang="html"><textarea class="sf-source" hidden>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;HTML — tables Assignment 3&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body leftmargin=&quot;100px&quot; topmargin=&quot;80px&quot;&gt;
+&lt;table border=&quot;1&quot; align=&quot;center&quot; width=&quot;60%&quot; cellpadding=&quot;10px&quot;&gt;
+			&lt;tr&gt;
+				&lt;th colspan=&quot;6&quot;&gt;Time Table&lt;/th&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;th rowspan=&quot;6&quot;&gt;Hours&lt;/th&gt;
+				&lt;th&gt;Mon&lt;/th&gt;
+				&lt;th&gt;Tue&lt;/th&gt;
+				&lt;th&gt;Wed&lt;/th&gt;
+				&lt;th&gt;Thu&lt;/th&gt;
+				&lt;th&gt;Fri&lt;/th&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Science&lt;/td&gt;
+				&lt;td&gt;Maths&lt;/td&gt;
+				&lt;td&gt;Science&lt;/td&gt;
+				&lt;td&gt;Maths&lt;/td&gt;
+				&lt;td&gt;Arts&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Science&lt;/td&gt;
+				&lt;td&gt;Maths&lt;/td&gt;
+				&lt;td&gt;Science&lt;/td&gt;
+				&lt;td&gt;Maths&lt;/td&gt;
+				&lt;td&gt;Arts&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;th colspan=&quot;5&quot; align=&quot;center&quot;&gt;LUNCH&lt;/th&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Science&lt;/td&gt;
+				&lt;td&gt;Maths&lt;/td&gt;
+				&lt;td&gt;Science&lt;/td&gt;
+				&lt;td&gt;Maths&lt;/td&gt;
+				&lt;td rowspan=&quot;2&quot;&gt;Project&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Science&lt;/td&gt;
+				&lt;td&gt;Maths&lt;/td&gt;
+				&lt;td&gt;Science&lt;/td&gt;
+				&lt;td&gt;Maths&lt;/td&gt;			
+			&lt;/tr&gt;
+		&lt;/table&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 4 ===================== -->
+    <article class="demo-card" id="html-tables-4" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 4</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Time Table</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-tables-4-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/tables/assignment-4.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Class Time Table Layout</h2>
+        <p class="demo-desc" id="html-tables-4-text">Design a full structured timetable layout using table headers and cell merging.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/tables/assignment-4.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe
+                class="preview-frame"
+                title="Class Time Table Layout Live Preview"
+                loading="lazy"
+                src="solutions/tables/assignment-4.html"
+                allowfullscreen scrolling="auto"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: Source Code Viewer -->
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/tables/assignment-4.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/tables/assignment-4.html" data-code-lang="html"><textarea class="sf-source" hidden>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;HTML — tables Assignment 4&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body leftmargin=&quot;100px&quot; topmargin=&quot;80px&quot;&gt;
+&lt;center&gt;&lt;h2&gt;TIME TABLE&lt;/h2&gt;&lt;/center&gt;
+		&lt;table border=&quot;1&quot; align=&quot;center&quot; width=&quot;60%&quot; cellpadding=&quot;10px&quot;&gt;
+			
+			&lt;tr&gt;
+				&lt;th&gt;Day/Period&lt;/th&gt;
+				&lt;th&gt;I &lt;br/&gt;9:30-10:20&lt;/th&gt;
+				&lt;th&gt;II &lt;br/&gt;10:20-11:10&lt;/th&gt;
+				&lt;th&gt;III&lt;br/&gt;12:00-12:40&lt;/th&gt;
+				&lt;th&gt;12:00-12:40&lt;/th&gt;
+				&lt;th&gt;IV&lt;br/&gt;12:40-1:30&lt;/th&gt;
+				&lt;th&gt;V&lt;br/&gt;1:30-2:20&lt;/th&gt;
+				&lt;th&gt;VI&lt;br/&gt;2:20-3:10&lt;/th&gt;
+				&lt;th&gt;VII&lt;br/&gt;3:10-4:00&lt;/th&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Monday&lt;/td&gt;
+				&lt;td&gt;Eng&lt;/td&gt;
+				&lt;td&gt;Mat&lt;/td&gt;
+				&lt;td&gt;Che&lt;/td&gt;
+				&lt;td rowspan=&quot;6&quot;&gt;LUNCH&lt;/td&gt;
+				&lt;td colspan=&quot;3&quot;&gt;LAB&lt;/td&gt;
+				&lt;td&gt;Phy&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Tuesday&lt;/td&gt;
+				&lt;td colspan=&quot;3&quot;&gt;LAB&lt;/td&gt;
+				&lt;td&gt;Eng&lt;/td&gt;
+				&lt;td&gt;Che&lt;/td&gt;
+				&lt;td&gt;Mat&lt;/td&gt;
+				&lt;td&gt;SPORTS&lt;/td&gt;
+			&lt;/tr&gt;		
+			&lt;tr&gt;
+				&lt;td&gt;Wednesday&lt;/td&gt;
+				&lt;td&gt;Mat&lt;/td&gt;
+				&lt;td&gt;Phy&lt;/td&gt;
+				&lt;td&gt;Eng&lt;/td&gt;
+				&lt;td&gt;Che&lt;/td&gt;
+				&lt;td colspan=&quot;3&quot;&gt;LIBRARY&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Thursday&lt;/td&gt;
+				&lt;td&gt;Phy&lt;/td&gt;
+				&lt;td&gt;Eng&lt;/td&gt;
+				&lt;td&gt;Che&lt;/td&gt;
+				&lt;td colspan=&quot;3&quot;&gt;LAB&lt;/td&gt;
+				&lt;td&gt;Mat&lt;/td&gt;				
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;Friday&lt;/td&gt;
+				&lt;td&gt;Phy&lt;/td&gt;
+				&lt;td&gt;Eng&lt;/td&gt;
+				&lt;td&gt;Che&lt;/td&gt;
+				&lt;td colspan=&quot;3&quot;&gt;LAB&lt;/td&gt;
+				&lt;td&gt;Mat&lt;/td&gt;				
+			&lt;/tr&gt;
+		&lt;/table&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 5 ===================== -->
+    <article class="demo-card" id="html-tables-5" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 5</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Complex Span</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-tables-5-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/tables/assignment-5.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Service Invoice / Performance Table</h2>
+        <p class="demo-desc" id="html-tables-5-text">Construct a detailed multi-header service report table using nested rowspan and colspan.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/tables/assignment-5.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe
+                class="preview-frame"
+                title="Service Invoice / Performance Table Live Preview"
+                loading="lazy"
+                src="solutions/tables/assignment-5.html"
+                allowfullscreen scrolling="auto"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: Source Code Viewer -->
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/tables/assignment-5.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/tables/assignment-5.html" data-code-lang="html"><textarea class="sf-source" hidden>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;HTML — tables Assignment 5&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body leftmargin=&quot;100px&quot; topmargin=&quot;80px&quot;&gt;
+&lt;table border=&quot;1&quot; width=&quot;800px&quot; align=&quot;center&quot; height=&quot;400px&quot; cellspacing=&quot;0&quot; cellpadding=&quot;10px&quot;&gt;
+			&lt;tr&gt;
+				&lt;td rowspan=&quot;2&quot; align=&quot;center&quot;&gt;Sr. NO&lt;/td&gt;
+				&lt;td rowspan=&quot;2&quot; align=&quot;center&quot;&gt;Details of the Services Provided&lt;/td&gt;
+				&lt;td rowspan=&quot;2&quot; align=&quot;center&quot;&gt;Qty&lt;/td&gt;
+				&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;Service Period&lt;/td&gt;
+				&lt;td colspan=&quot;4&quot; align=&quot;center&quot;&gt;Service Performance Details&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td align=&quot;center&quot;&gt;From&lt;/td&gt;
+				&lt;td align=&quot;center&quot;&gt;To&lt;/td&gt;
+				&lt;td align=&quot;center&quot;&gt;S.No&lt;/td&gt;
+				&lt;td align=&quot;center&quot;&gt;Service ID No:&lt;/td&gt;
+				&lt;td align=&quot;center&quot;&gt;Gap in Service (in days)&lt;/td&gt;
+				&lt;td align=&quot;center&quot;&gt;Overall Performance Remarks (Satisfactory/ un-satisfactory)&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td rowspan=&quot;3&quot; align=&quot;center&quot; valign=&quot;top&quot;&gt;1&lt;/td&gt;
+				&lt;td rowspan=&quot;3&quot; align=&quot;center&quot;&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td align=&quot;center&quot; &gt;1&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td align=&quot;center&quot; &gt;2&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td align=&quot;center&quot; &gt;3&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td rowspan=&quot;2&quot; align=&quot;center&quot; valign=&quot;top&quot;&gt;2&lt;/td&gt;
+				&lt;td rowspan=&quot;2&quot;&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td align=&quot;center&quot;&gt;1&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td align=&quot;center&quot;&gt;2&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+				&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+		&lt;/table&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 6 ===================== -->
+    <article class="demo-card" id="html-tables-6" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 6</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Table Layout</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-tables-6-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/tables/assignment-6.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Online Exam System Website Layout</h2>
+        <p class="demo-desc" id="html-tables-6-text">Create a complete multi-section web layout with header, navigation, sidebar, and profiles using tables.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/tables/assignment-6.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe
+                class="preview-frame"
+                title="Online Exam System Website Layout Live Preview"
+                loading="lazy"
+                src="solutions/tables/assignment-6.html"
+                allowfullscreen scrolling="auto"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: Source Code Viewer -->
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/tables/assignment-6.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/tables/assignment-6.html" data-code-lang="html"><textarea class="sf-source" hidden>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;HTML — tables Assignment 6&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body leftmargin=&quot;100px&quot; topmargin=&quot;80px&quot;&gt;
+&lt;table width=&quot;90%&quot; align=&quot;center&quot; border=&quot;1&quot; cellspacing=&quot;0&quot; cellpadding=&quot;10px&quot;&gt;
+			&lt;tr height=&quot;180px&quot; bgcolor=&quot;orange&quot;&gt;
+				&lt;td align=&quot;center&quot; colspan=&quot;2&quot;&gt;
+					&lt;font size=&quot;7&quot; color=&quot;white&quot;&gt;Online Exam System&lt;/font&gt;
+				&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr height=&quot;40px&quot;&gt;
+				&lt;td colspan=&quot;2&quot; bgcolor=&quot;gold&quot;&gt;
+					&lt;a href=&quot;#&quot;&gt;HOME&lt;/a&gt; || &lt;a href=&quot;about.html&quot;&gt;ABOUT US&lt;/a&gt; || 
+					&lt;a href=&quot;#&quot;&gt;Courses &lt;/a&gt; || &lt;a href=&quot;#&quot;&gt;Exam Date &lt;/a&gt; || 
+					&lt;a href=&quot;#&quot;&gt;Result &lt;/a&gt; || 
+					&lt;a href=&quot;#&quot;&gt;Gallery &lt;/a&gt; 
+					&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr bgcolor=&quot;green&quot; height=&quot;40px&quot;&gt;
+				&lt;td colspan=&quot;2&quot;&gt;
+					&lt;marquee&gt;&lt;b&gt;&lt;i&gt;
+						&lt;font color=&quot;white&quot;&gt;Welcome to Online Exam System&lt;/font&gt;
+					&lt;/i&gt;&lt;/b&gt;&lt;/marquee&gt;
+				&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr height=&quot;400px&quot; bgcolor=&quot;gray&quot;&gt;
+				&lt;td width=&quot;70%&quot; valign=&quot;top&quot;&gt;
+					&lt;h1&gt;Welcome to Online Exam System&lt;/h1&gt;
+					&lt;hr color=&quot;white&quot;/&gt;
+					&lt;img src=&quot;../../image/profile.png&quot; width=&quot;120px&quot; align=&quot;left&quot; hspace=&quot;30px&quot; border=&quot;3&quot;/&gt;
+					&lt;font color=&quot;white&quot;&gt;
+					&lt;p align=&quot;justify&quot;&gt;
+						Video provides a powerful way to help you prove your point. When you click Online Video, you can paste in the embed code for the video you want to add. You can also type a keyword to search online for the video that best fits your document.
+						To make your document look professionally produced, Word provides header, footer, cover page, and text box designs that complement each other. For example, you can add a matching cover page, header, and sidebar. Click Insert and then choose the elements you want from the different galleries.
+					&lt;/p&gt;
+					&lt;p align=&quot;justify&quot;&gt;
+						Themes and styles also help keep your document coordinated. When you click Design and choose a new Theme, the pictures, charts, and SmartArt graphics change to match your new theme. When you apply styles, your headings change to match the new theme.
+						Save time in Word with new buttons that show up where you need them. To change the way a picture fits in your document, click it and a button for layout options appears next to it. When you work on a table, click where you want to add a row or a column, and then click the plus sign.
+
+					&lt;/p&gt;
+					&lt;/font&gt;
+				&lt;/td&gt;
+				
+				&lt;td width=&quot;30%&quot; valign=&quot;top&quot; align=&quot;center&quot; bgcolor=&quot;skyblue&quot;&gt;
+					&lt;h2&gt; Our Members&lt;/h2&gt;
+					&lt;hr color=&quot;red&quot;/&gt;
+					&lt;marquee direction=&quot;up&quot; height=&quot;300px&quot;&gt;
+					&lt;center&gt;
+						&lt;img src=&quot;../../image/profile.png&quot; width=&quot;120px&quot;/&gt;&lt;br/&gt;&lt;b&gt;Director&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;
+						&lt;img src=&quot;../../image/profile.png&quot; width=&quot;120px&quot;/&gt;&lt;br/&gt;&lt;b&gt;Manager&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;
+						&lt;img src=&quot;../../image/profile.png&quot; width=&quot;120px&quot;/&gt;&lt;br/&gt;&lt;b&gt;Sales Manager&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;
+						&lt;/center&gt;
+					&lt;/marquee&gt;
+					
+				&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr height=&quot;50px&quot; bgcolor=&quot;orange&quot;&gt;
+				&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;
+					Copyright &amp;copy; 2022 All Rights Reserved
+				&lt;/td&gt;
+			&lt;/tr&gt;
+		&lt;/table&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- Fullscreen Live Preview Modal -->
+  <div class="preview-modal" id="previewModal" onclick="closePreviewModal()">
+    <div class="preview-modal-dialog" onclick="event.stopPropagation()">
+      <div class="preview-modal-header">
+        <div class="preview-modal-title">
+          <i class="fa-solid fa-play" style="color: var(--lang-accent);"></i>
+          <span id="previewModalTitle">Live Preview</span>
+        </div>
+        <button type="button" class="preview-modal-close" onclick="closePreviewModal()" title="Close preview">&times;</button>
+      </div>
+      <iframe
+        id="previewModalFrame"
+        class="preview-modal-frame"
+        title="Fullscreen Live Preview"
+        src="about:blank"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </div>
+
+  <div class="toast" id="toastNotice">
+    <i class="fa-solid fa-check-circle"></i>
+    <span>Copied to clipboard!</span>
+  </div>
+
+  <!-- Dedicated reusable scripts -->
+  <script src="../../js/preview/preview-pages.js"></script>
+  <script src="../../js/preview/code-viewer.js"></script>
+</body>
+</html>

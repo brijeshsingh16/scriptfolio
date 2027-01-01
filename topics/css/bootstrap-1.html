@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D3D6C7BB8M"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-D3D6C7BB8M');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS — Bootstrap Assignment 1</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="../../images/icon/logo.png">
+  <!-- Dedicated reusable stylesheets -->
+  <link rel="stylesheet" href="../../css/preview/lang-themes.css">
+  <link rel="stylesheet" href="../../css/preview/preview-pages.css">
+  <link rel="stylesheet" href="../../css/preview/code-viewer.css">
+</head>
+<body data-lang="css">
+
+  <!-- ==================== PAGE HEADER ==================== -->
+  <header class="page-header">
+    <div class="header-info">
+      <div class="header-title-row">
+        <div class="header-icon-box">
+          <i class="fa-brands fa-css3-alt"></i>
+        </div>
+        <div>
+          <h1>CSS: Bootstrap Assignment 1</h1>
+          <p>Live CSS preview on top, built-in syntax-highlighted source code directly below.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-meta">
+      <span class="header-badge header-badge--lang">
+        <span class="lang-dot"></span>
+        <span>CSS</span>
+      </span>
+      <span class="header-badge">
+        <i class="fa-solid fa-layer-group"></i>
+        <span id="totalDemosCount">0 Solutions</span>
+      </span>
+    </div>
+  </header>
+
+  <!-- ==================== DEMOS FEED ==================== -->
+  <main class="demos-container" id="demosContainer">
+
+    <article class="demo-card" id="css-bootstrap-1" data-lang="css">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Solution 1</span>
+            <span class="lang-pill"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+            <span class="topic-tag">Bootstrap 5</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('css-bootstrap-1-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/bootstrap-1.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">TechNova — Technology Solutions Landing Page</h2>
+        <p class="demo-desc" id="css-bootstrap-1-text">Responsive Bootstrap 5 landing page with navbar, hero section, service cards, about stats, CTA banner, and footer.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/bootstrap-1.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe
+                class="preview-frame"
+                title="TechNova — Technology Solutions Landing Page Live Preview"
+                loading="lazy"
+                src="solutions/bootstrap-1.html"
+                allowfullscreen scrolling="auto"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: Source Code Viewer -->
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/bootstrap-1.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/bootstrap-1.html" data-code-lang="css"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;title&gt;TechNova | Technology Solutions&lt;/title&gt;
+    &lt;link href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;/head&gt;
+&lt;body class=&quot;bg-light&quot;&gt;
+
+&lt;!-- Navbar --&gt;
+&lt;nav class=&quot;navbar navbar-expand-lg navbar-dark bg-dark&quot;&gt;
+    &lt;div class=&quot;container&quot;&gt;
+        &lt;a class=&quot;navbar-brand fw-bold fs-3&quot; href=&quot;#&quot;&gt;TechNova.&lt;/a&gt;
+        &lt;button class=&quot;navbar-toggler&quot; type=&quot;button&quot; data-bs-toggle=&quot;collapse&quot; data-bs-target=&quot;#nav&quot;&gt;
+            &lt;span class=&quot;navbar-toggler-icon&quot;&gt;&lt;/span&gt;
+        &lt;/button&gt;
+        &lt;div class=&quot;collapse navbar-collapse&quot; id=&quot;nav&quot;&gt;
+            &lt;ul class=&quot;navbar-nav ms-auto&quot;&gt;
+                &lt;li class=&quot;nav-item&quot;&gt;&lt;a class=&quot;nav-link active&quot; href=&quot;#home&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;
+                &lt;li class=&quot;nav-item&quot;&gt;&lt;a class=&quot;nav-link&quot; href=&quot;#services&quot;&gt;Services&lt;/a&gt;&lt;/li&gt;
+                &lt;li class=&quot;nav-item&quot;&gt;&lt;a class=&quot;nav-link&quot; href=&quot;#about&quot;&gt;About&lt;/a&gt;&lt;/li&gt;
+                &lt;li class=&quot;nav-item&quot;&gt;&lt;a class=&quot;nav-link&quot; href=&quot;#contact&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+            &lt;a href=&quot;#contact&quot; class=&quot;btn btn-primary ms-lg-3&quot;&gt;Get Started&lt;/a&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/nav&gt;
+
+&lt;!-- Hero --&gt;
+&lt;header id=&quot;home&quot; class=&quot;bg-dark text-white py-5&quot;&gt;
+    &lt;div class=&quot;container py-5&quot;&gt;
+        &lt;div class=&quot;row align-items-center&quot;&gt;
+            &lt;div class=&quot;col-lg-6&quot;&gt;
+                &lt;span class=&quot;badge bg-primary mb-3&quot;&gt;Innovation Starts Here&lt;/span&gt;
+                &lt;h1 class=&quot;display-3 fw-bold&quot;&gt;Build Your Future With Technology&lt;/h1&gt;
+                &lt;p class=&quot;lead text-white-50 my-4&quot;&gt;
+                    We help businesses grow with innovative digital solutions,
+                    smart software and modern technology.
+                &lt;/p&gt;
+                &lt;a href=&quot;#services&quot; class=&quot;btn btn-primary btn-lg me-2&quot;&gt;Explore Services&lt;/a&gt;
+                &lt;a href=&quot;#about&quot; class=&quot;btn btn-outline-light btn-lg&quot;&gt;Learn More&lt;/a&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;col-lg-6 mt-5 mt-lg-0&quot;&gt;
+                &lt;img src=&quot;https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&quot;
+                     class=&quot;img-fluid rounded-4 shadow&quot; alt=&quot;Technology workspace&quot;&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/header&gt;
+
+&lt;!-- Services --&gt;
+&lt;section id=&quot;services&quot; class=&quot;py-5&quot;&gt;
+    &lt;div class=&quot;container py-4&quot;&gt;
+        &lt;div class=&quot;text-center mb-5&quot;&gt;
+            &lt;h2 class=&quot;fw-bold&quot;&gt;Our Services&lt;/h2&gt;
+            &lt;p class=&quot;text-secondary&quot;&gt;Everything you need to grow your business.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;row g-4&quot;&gt;
+            &lt;div class=&quot;col-md-4&quot;&gt;
+                &lt;div class=&quot;card h-100 border-0 shadow-sm&quot;&gt;
+                    &lt;img src=&quot;https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&quot;
+                         class=&quot;card-img-top&quot; alt=&quot;Web development&quot;&gt;
+                    &lt;div class=&quot;card-body p-4&quot;&gt;
+                        &lt;h4&gt;Web Development&lt;/h4&gt;
+                        &lt;p class=&quot;text-secondary&quot;&gt;Modern, responsive and high-performance websites for your business.&lt;/p&gt;
+                        &lt;a href=&quot;#contact&quot; class=&quot;btn btn-outline-primary&quot;&gt;Learn More&lt;/a&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;col-md-4&quot;&gt;
+                &lt;div class=&quot;card h-100 border-0 shadow-sm&quot;&gt;
+                    &lt;img src=&quot;https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&quot;
+                         class=&quot;card-img-top&quot; alt=&quot;Data analytics&quot;&gt;
+                    &lt;div class=&quot;card-body p-4&quot;&gt;
+                        &lt;h4&gt;Data Analytics&lt;/h4&gt;
+                        &lt;p class=&quot;text-secondary&quot;&gt;Turn business data into meaningful insights and better decisions.&lt;/p&gt;
+                        &lt;a href=&quot;#contact&quot; class=&quot;btn btn-outline-primary&quot;&gt;Learn More&lt;/a&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;col-md-4&quot;&gt;
+                &lt;div class=&quot;card h-100 border-0 shadow-sm&quot;&gt;
+                    &lt;img src=&quot;https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&quot;
+                         class=&quot;card-img-top&quot; alt=&quot;Cyber security&quot;&gt;
+                    &lt;div class=&quot;card-body p-4&quot;&gt;
+                        &lt;h4&gt;Cyber Security&lt;/h4&gt;
+                        &lt;p class=&quot;text-secondary&quot;&gt;Protect your digital assets with reliable security solutions.&lt;/p&gt;
+                        &lt;a href=&quot;#contact&quot; class=&quot;btn btn-outline-primary&quot;&gt;Learn More&lt;/a&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- About --&gt;
+&lt;section id=&quot;about&quot; class=&quot;bg-white py-5&quot;&gt;
+    &lt;div class=&quot;container py-4 text-center&quot;&gt;
+        &lt;h2 class=&quot;fw-bold&quot;&gt;Why Choose TechNova?&lt;/h2&gt;
+        &lt;p class=&quot;text-secondary col-lg-8 mx-auto&quot;&gt;
+            Our team combines creativity, technology and experience
+            to deliver solutions that help businesses succeed.
+        &lt;/p&gt;
+        &lt;div class=&quot;row g-4 mt-4&quot;&gt;
+            &lt;div class=&quot;col-md-4&quot;&gt;
+                &lt;h2 class=&quot;text-primary fw-bold&quot;&gt;150+&lt;/h2&gt;
+                &lt;p&gt;Projects Completed&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;col-md-4&quot;&gt;
+                &lt;h2 class=&quot;text-primary fw-bold&quot;&gt;100+&lt;/h2&gt;
+                &lt;p&gt;Happy Clients&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;col-md-4&quot;&gt;
+                &lt;h2 class=&quot;text-primary fw-bold&quot;&gt;5+&lt;/h2&gt;
+                &lt;p&gt;Years Experience&lt;/p&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- Contact CTA --&gt;
+&lt;section id=&quot;contact&quot; class=&quot;bg-primary text-white text-center py-5&quot;&gt;
+    &lt;div class=&quot;container py-4&quot;&gt;
+        &lt;h2 class=&quot;fw-bold&quot;&gt;Ready to Build Something Amazing?&lt;/h2&gt;
+        &lt;p class=&quot;lead&quot;&gt;Let&#39;s turn your ideas into reality.&lt;/p&gt;
+        &lt;a href=&quot;mailto:hello@technova.example&quot; class=&quot;btn btn-light btn-lg&quot;&gt;Contact Us&lt;/a&gt;
+    &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- Footer --&gt;
+&lt;footer class=&quot;bg-dark text-white py-4&quot;&gt;
+    &lt;div class=&quot;container text-center&quot;&gt;
+        &lt;h4 class=&quot;fw-bold&quot;&gt;TechNova.&lt;/h4&gt;
+        &lt;p class=&quot;text-white-50&quot;&gt;Innovating the Digital World.&lt;/p&gt;
+        &lt;div class=&quot;mb-3&quot;&gt;
+            &lt;a href=&quot;#home&quot; class=&quot;text-white text-decoration-none mx-2&quot;&gt;Home&lt;/a&gt;
+            &lt;a href=&quot;#services&quot; class=&quot;text-white text-decoration-none mx-2&quot;&gt;Services&lt;/a&gt;
+            &lt;a href=&quot;#about&quot; class=&quot;text-white text-decoration-none mx-2&quot;&gt;About&lt;/a&gt;
+        &lt;/div&gt;
+        &lt;hr class=&quot;border-secondary&quot;&gt;
+        &lt;p class=&quot;small mb-0&quot;&gt;&amp;copy; 2026 TechNova. All Rights Reserved.&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/footer&gt;
+
+
+&lt;script src=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- Fullscreen Live Preview Modal -->
+  <div class="preview-modal" id="previewModal" onclick="closePreviewModal()">
+    <div class="preview-modal-dialog" onclick="event.stopPropagation()">
+      <div class="preview-modal-header">
+        <div class="preview-modal-title">
+          <i class="fa-solid fa-play" style="color: var(--lang-accent);"></i>
+          <span id="previewModalTitle">Live Preview</span>
+        </div>
+        <button type="button" class="preview-modal-close" onclick="closePreviewModal()" title="Close preview">&times;</button>
+      </div>
+      <iframe
+        id="previewModalFrame"
+        class="preview-modal-frame"
+        title="Fullscreen Live Preview"
+        src="about:blank"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </div>
+
+  <div class="toast" id="toastNotice">
+    <i class="fa-solid fa-check-circle"></i>
+    <span>Copied to clipboard!</span>
+  </div>
+
+  <!-- Dedicated reusable scripts -->
+  <script src="../../js/preview/preview-pages.js"></script>
+  <script src="../../js/preview/code-viewer.js"></script>
+</body>
+</html>

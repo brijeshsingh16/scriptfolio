@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D3D6C7BB8M"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-D3D6C7BB8M');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML — Forms</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="../../images/icon/logo.png">
+  <!-- Dedicated reusable stylesheets -->
+  <link rel="stylesheet" href="../../css/preview/lang-themes.css">
+  <link rel="stylesheet" href="../../css/preview/preview-pages.css">
+  <link rel="stylesheet" href="../../css/preview/code-viewer.css">
+</head>
+<body data-lang="html">
+
+  <!-- ==================== PAGE HEADER ==================== -->
+  <header class="page-header">
+    <div class="header-info">
+      <div class="header-title-row">
+        <div class="header-icon-box">
+          <i class="fa-brands fa-html5"></i>
+        </div>
+        <div>
+          <h1>HTML: Forms</h1>
+          <p>Each assignment is split into its own card with live preview on top and source embed directly below.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-meta">
+      <span class="header-badge header-badge--lang">
+        <span class="lang-dot"></span>
+        <span>HTML</span>
+      </span>
+      <span class="header-badge">
+        <i class="fa-solid fa-layer-group"></i>
+        <span id="totalDemosCount">0 Solutions</span>
+      </span>
+    </div>
+  </header>
+
+  <!-- ==================== ASSIGNMENTS FEED ==================== -->
+  <main class="demos-container" id="demosContainer">
+
+    <!-- ===================== ASSIGNMENT 1 ===================== -->
+    <article class="demo-card" id="html-forms-1" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 1</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Form Inputs</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-forms-1-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/forms/assignment-1.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Basic Student Registration Form</h2>
+        <p class="demo-desc" id="html-forms-1-text">Build a clean student registration form with text inputs, date picker, radio buttons, and textarea.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/forms/assignment-1.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe
+                class="preview-frame"
+                title="Basic Student Registration Form Live Preview"
+                loading="lazy"
+                src="solutions/forms/assignment-1.html"
+                allowfullscreen scrolling="auto"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: Source Code Viewer -->
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/forms/assignment-1.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/forms/assignment-1.html" data-code-lang="html"><textarea class="sf-source" hidden>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;HTML — forms Assignment 1&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body leftmargin=&quot;100px&quot; topmargin=&quot;80px&quot;&gt;
+&lt;form&gt;
+			&lt;table border=&quot;1&quot; align=&quot;center&quot; width=&quot;60%&quot; cellpadding=&quot;5px&quot;&gt;
+				&lt;tr&gt;
+					&lt;th colspan=&quot;2&quot;&gt;&lt;h2&gt;Registration Form&lt;/h2&gt;&lt;/th&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label&gt;Student Name&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label&gt;Father&#39;s Name&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label&gt;Mother&#39;s Name&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label&gt;Date of Birth&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;date&quot;&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label&gt;Gender&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;label&gt;Male&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;gender&quot;&gt;&lt;label&gt;Female&lt;/label&gt;&lt;input name=&quot;gender&quot; type=&quot;radio&quot;&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label&gt;Email ID&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;email&quot;&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label&gt;Mobile No.&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label&gt;Address&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;textarea rows=&quot;4&quot;&gt;&lt;/textarea&gt;&lt;/td&gt;
+				&lt;/tr&gt;				
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label&gt;State&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label&gt;City&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;button&quot; value=&quot;Submit&quot;/&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+			&lt;/table&gt;
+		&lt;/form&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 2 ===================== -->
+    <article class="demo-card" id="html-forms-2" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 2</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Radio &amp; Select</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-forms-2-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/forms/assignment-2.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Extended Registration Form with Categories</h2>
+        <p class="demo-desc" id="html-forms-2-text">Add category selection, handicap status, and dropdown fields to the student registration form.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/forms/assignment-2.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe
+                class="preview-frame"
+                title="Extended Registration Form with Categories Live Preview"
+                loading="lazy"
+                src="solutions/forms/assignment-2.html"
+                allowfullscreen scrolling="auto"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: Source Code Viewer -->
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/forms/assignment-2.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/forms/assignment-2.html" data-code-lang="html"><textarea class="sf-source" hidden>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;HTML — forms Assignment 2&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body leftmargin=&quot;100px&quot; topmargin=&quot;80px&quot;&gt;
+&lt;form&gt;
+			&lt;table align=&quot;center&quot; width=&quot;60%&quot; cellpadding=&quot;5px&quot; border=&quot;1&quot;&gt;
+				&lt;tr&gt;
+					&lt;th colspan=&quot;4&quot;&gt;&lt;h2&gt;Registration Form&lt;/h2&gt;&lt;/th&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td width=&quot;25%&quot;&gt;&lt;label for=&quot;t1&quot;&gt;Student Name&lt;/label&gt;&lt;/td&gt;
+					&lt;td width=&quot;25%&quot;&gt;						
+						&lt;input id=&quot;t1&quot; type=&quot;text&quot; placeholder=&quot;First Name&quot; required&gt;
+					&lt;/td&gt;
+					&lt;td width=&quot;25%&quot;&gt;						
+						&lt;input id=&quot;t2&quot; type=&quot;text&quot; placeholder=&quot;Middle Name&quot;&gt;
+					&lt;/td&gt;
+					&lt;td width=&quot;25%&quot;&gt; 
+						&lt;input id=&quot;t3&quot; type=&quot;text&quot; placeholder=&quot;Last Name&quot; required&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label for=&quot;t2&quot;&gt;Father&#39;s Name&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input id=&quot;t2&quot; type=&quot;text&quot; placeholder=&quot;Enter your father&#39;s Name&quot;&gt;&lt;/td&gt;
+				
+					&lt;td&gt;&lt;label for=&quot;t3&quot;&gt;Mother&#39;s Name&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input id=&quot;t3&quot; type=&quot;text&quot; placeholder=&quot;Enter your Mother&#39;s Name&quot; required&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label for=&quot;t4&quot;&gt;Date of Birth&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input id=&quot;t4&quot; type=&quot;date&quot; required&gt;&lt;/td&gt;
+				
+					&lt;td&gt;&lt;label&gt;Gender&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;
+						&lt;label for=&quot;r1&quot;&gt;Male&lt;/label&gt;&lt;input id=&quot;r1&quot; type=&quot;radio&quot; name=&quot;gender&quot;&gt;
+						&lt;label for=&quot;r2&quot;&gt;Female&lt;/label&gt;&lt;input id=&quot;r2&quot; type=&quot;radio&quot; name=&quot;gender&quot;&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label for=&quot;t4&quot;&gt;Category&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;
+						&lt;label&gt;Gen&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;cat&quot;&gt;
+						&lt;label&gt;OBC&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;cat&quot;&gt;
+						&lt;label&gt;SC/ST&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;cat&quot;&gt;
+					&lt;/td&gt;
+				
+					&lt;td&gt;&lt;label&gt; Handicapped &lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;
+						&lt;label&gt;Yes&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;hand&quot;&gt;
+						&lt;label&gt;No&lt;/label&gt;&lt;input  type=&quot;radio&quot; name=&quot;hand&quot; &gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label for=&quot;t4&quot;&gt;Ex-Serviceman&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;
+						&lt;label&gt;Yes&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;ser&quot;&gt;
+						&lt;label&gt;NO&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;ser&quot;&gt;
+						
+					&lt;/td&gt;
+				
+					&lt;td&gt;&lt;label&gt; EWS  &lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;
+						&lt;label&gt;Yes&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;ews&quot;&gt;
+						&lt;label&gt;No&lt;/label&gt;&lt;input  type=&quot;radio&quot; name=&quot;ews&quot;&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label for=&quot;t5&quot;&gt;Email ID&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input id=&quot;t5&quot; type=&quot;email&quot;&gt;&lt;/td&gt;
+				
+					&lt;td&gt;&lt;label for=&quot;t6&quot;&gt;Mobile No.&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input id=&quot;t6&quot; type=&quot;text&quot; maxlength=&quot;10&quot;&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+							
+				&lt;tr&gt;
+					&lt;td&gt;&lt;label&gt;State&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;Select any One&lt;/option&gt;
+							&lt;option&gt;Uttar Pradesh&lt;/option&gt;
+							&lt;option&gt;Madhya Pradesh&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;
+				
+					&lt;td&gt;&lt;label&gt;City&lt;/label&gt;&lt;/td&gt;
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;Select any One&lt;/option&gt;
+							&lt;option&gt;Prayagraj&lt;/option&gt;
+							&lt;option&gt;Kanpur&lt;/option&gt;
+							&lt;option&gt;Bhopal&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;Upload Photo&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;file&quot;/&gt;&lt;/td&gt;
+					&lt;td&gt;Upload Signature&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;file&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;	
+				&lt;tr&gt;
+					&lt;td&gt;&lt;/td&gt;
+					&lt;td colspan=&quot;3&quot; align=&quot;center&quot;&gt;
+						&lt;input type=&quot;button&quot; value=&quot;Submit&quot;/&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+			&lt;/table&gt;
+		&lt;/form&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 3 ===================== -->
+    <article class="demo-card" id="html-forms-3" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 3</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Full Form</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-forms-3-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/forms/assignment-3.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">O Level Course Registration Application</h2>
+        <p class="demo-desc" id="html-forms-3-text">Create a comprehensive NIELIT O Level registration form structured in HTML tables.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/forms/assignment-3.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe
+                class="preview-frame"
+                title="O Level Course Registration Application Live Preview"
+                loading="lazy"
+                src="solutions/forms/assignment-3.html"
+                allowfullscreen scrolling="auto"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: Source Code Viewer -->
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/forms/assignment-3.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/forms/assignment-3.html" data-code-lang="html"><textarea class="sf-source" hidden>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;HTML — forms Assignment 3&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body leftmargin=&quot;100px&quot; topmargin=&quot;80px&quot;&gt;
+&lt;center&gt;&lt;h3&gt;REGISTRATION APPLICATION FORM FOR COURSE - O LEVEL&lt;/h3&gt;&lt;/center&gt;
+		&lt;form&gt;
+			&lt;table align=&quot;center&quot; width=&quot;80%&quot; border=&quot;1&quot; cellpadding=&quot;5px&quot; cellspacing=&quot;0&quot;&gt;
+				&lt;tr bgcolor=&quot;#0090b8&quot;&gt;
+					&lt;td colspan=&quot;3&quot;&gt;&lt;font color=&quot;white&quot;&gt;&lt;b&gt;1. Registration Form&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;1.0&lt;/td&gt;
+					&lt;td&gt;Have you got online reference number for enrolment with&lt;br/&gt; NIELIT/Accreditation/Extension Center &lt;/td&gt;
+					&lt;td&gt;&lt;label&gt;No&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;enroll&quot;/&gt;&lt;label&gt;Yes&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;enroll&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;1.1&lt;/td&gt;
+					&lt;td&gt;Registration sought for&lt;/td&gt;
+					&lt;td&gt;
+						&lt;select disabled&gt;
+							&lt;option&gt;O LEVEL&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;1.2&lt;/td&gt;
+					&lt;td&gt;Applied As&lt;/td&gt;
+					&lt;td&gt;&lt;label&gt;Direct Candidate&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;type&quot; checked/&gt;&lt;label&gt;Through Institute&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;type&quot;/&gt;&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;1.3&lt;/td&gt;
+					&lt;td&gt;Exam Cycle &lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot; value=&quot;July, 2022&quot; readonly/&gt;&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;1.4&lt;/td&gt;
+					&lt;td&gt;Registration Fee Will Be Paid By? &lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot; value=&quot;Candidate Direct to NIELIT&quot; disabled/&gt;&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr bgcolor=&quot;#0090b8&quot;&gt;
+					&lt;td colspan=&quot;3&quot;&gt;&lt;font color=&quot;white&quot;&gt;&lt;b&gt;2. Applicant&#39;s Personal Details&lt;/b&gt;&lt;/font&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;2.1&lt;/td&gt;
+					&lt;td&gt;Applicant&#39;s full name &lt;/td&gt;
+					&lt;td&gt;
+						&lt;select &gt;
+							&lt;option&gt;--Select --&lt;/option&gt;
+							&lt;option&gt;Mr.&lt;/option&gt;
+							&lt;option&gt;Ms.&lt;/option&gt;
+							&lt;option&gt;Others&lt;/option&gt;
+						&lt;/select&gt;
+						&lt;input type=&quot;text&quot; size=&quot;20&quot;/&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;2.2&lt;/td&gt;
+					&lt;td&gt;Care Of &lt;/td&gt;
+					&lt;td&gt;&lt;label&gt;Parents&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;care&quot; checked/&gt;&lt;label&gt;Guardian &lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;care&quot;/&gt;&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;2.2.1&lt;/td&gt;
+					&lt;td&gt;Father&#39;s Name &lt;/td&gt;
+					&lt;td&gt;
+						&lt;select disabled &gt;
+							&lt;option&gt;Mr.&lt;/option&gt;
+						&lt;/select&gt;
+						&lt;input type=&quot;text&quot; size=&quot;20&quot;/&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;2.2.2&lt;/td&gt;
+					&lt;td&gt;Mother&#39;s Name &lt;/td&gt;
+					&lt;td&gt;
+						&lt;select disabled &gt;
+							&lt;option&gt;Mrs.&lt;/option&gt;
+						&lt;/select&gt;
+						&lt;input type=&quot;text&quot; size=&quot;20&quot;/&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;2.3&lt;/td&gt;
+					&lt;td&gt;Gender&lt;/td&gt;
+					&lt;td&gt;
+						&lt;label&gt;Male&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Gender&quot;/&gt;
+						&lt;label&gt;Female &lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Gender&quot;/&gt;
+						&lt;label&gt;Others &lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Gender&quot;/&gt;
+					&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;2.4&lt;/td&gt;
+					&lt;td&gt;Date of Birth&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;date&quot;/&gt;
+					&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;2.5&lt;/td&gt;
+					&lt;td&gt;Marital Status&lt;/td&gt;
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;--Select--&lt;/option&gt;
+							&lt;option&gt;Single&lt;/option&gt;
+							&lt;option&gt;Married&lt;/option&gt;
+							&lt;option&gt;Divorced&lt;/option&gt;
+							&lt;option&gt;Widowed&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;2.6&lt;/td&gt;
+					&lt;td&gt;Category &lt;/td&gt;
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;--Select--&lt;/option&gt;
+							&lt;option&gt;General&lt;/option&gt;
+							&lt;option&gt;OBC&lt;/option&gt;
+							&lt;option&gt;SC&lt;/option&gt;
+							&lt;option&gt;ST&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;2.7&lt;/td&gt;
+					&lt;td&gt;Handicapped &lt;/td&gt;
+					&lt;td&gt;&lt;label&gt;No&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Handicapped&quot; checked/&gt;&lt;label&gt;Yes&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Handicapped&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;2.8&lt;/td&gt;
+					&lt;td&gt;Ex-Serviceman &lt;/td&gt;
+					&lt;td&gt;&lt;label&gt;No&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Serviceman&quot; checked/&gt;&lt;label&gt;Yes&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Serviceman&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;2.9&lt;/td&gt;
+					&lt;td&gt;EWS &lt;/td&gt;
+					&lt;td&gt;&lt;label&gt;No&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;EWS&quot; checked/&gt;&lt;label&gt;Yes&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;EWS&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;2.10&lt;/td&gt;
+					&lt;td&gt;Religion &lt;/td&gt;
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;--Select--&lt;/option&gt;
+							&lt;option&gt;Hindu&lt;/option&gt;
+							&lt;option&gt;Muslim&lt;/option&gt;
+							&lt;option&gt;Jain&lt;/option&gt;
+							&lt;option&gt;Christianity&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr bgcolor=&quot;#0090b8&quot;&gt;
+					&lt;td colspan=&quot;3&quot;&gt;3. Contact Details&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;3.1&lt;/td&gt;
+					&lt;td&gt;Mobile Number&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;tel&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;3.2&lt;/td&gt;
+					&lt;td&gt;Email ID&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;email&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;3.3&lt;/td&gt;
+					&lt;td&gt;Address Line 1&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;3.4&lt;/td&gt;
+					&lt;td&gt;Address Line 2&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;3.5&lt;/td&gt;
+					&lt;td&gt;City&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;3.6&lt;/td&gt;
+					&lt;td&gt;State&lt;/td&gt;
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;--Select--&lt;/option&gt;
+							&lt;option value=&quot;Andhra Pradesh&quot;&gt;Andhra Pradesh&lt;/option&gt;
+							&lt;option value=&quot;Andaman and Nicobar Islands&quot;&gt;Andaman and Nicobar Islands&lt;/option&gt;
+							&lt;option value=&quot;Arunachal Pradesh&quot;&gt;Arunachal Pradesh&lt;/option&gt;
+							&lt;option value=&quot;Assam&quot;&gt;Assam&lt;/option&gt;
+							&lt;option value=&quot;Bihar&quot;&gt;Bihar&lt;/option&gt;
+							&lt;option value=&quot;Chandigarh&quot;&gt;Chandigarh&lt;/option&gt;
+							&lt;option value=&quot;Chhattisgarh&quot;&gt;Chhattisgarh&lt;/option&gt;
+							&lt;option value=&quot;Dadar and Nagar Haveli&quot;&gt;Dadar and Nagar Haveli&lt;/option&gt;
+							&lt;option value=&quot;Daman and Diu&quot;&gt;Daman and Diu&lt;/option&gt;
+							&lt;option value=&quot;Delhi&quot;&gt;Delhi&lt;/option&gt;
+							&lt;option value=&quot;Lakshadweep&quot;&gt;Lakshadweep&lt;/option&gt;
+							&lt;option value=&quot;Puducherry&quot;&gt;Puducherry&lt;/option&gt;
+							&lt;option value=&quot;Goa&quot;&gt;Goa&lt;/option&gt;
+							&lt;option value=&quot;Gujarat&quot;&gt;Gujarat&lt;/option&gt;
+							&lt;option value=&quot;Haryana&quot;&gt;Haryana&lt;/option&gt;
+							&lt;option value=&quot;Himachal Pradesh&quot;&gt;Himachal Pradesh&lt;/option&gt;
+							&lt;option value=&quot;Jammu and Kashmir&quot;&gt;Jammu and Kashmir&lt;/option&gt;
+							&lt;option value=&quot;Jharkhand&quot;&gt;Jharkhand&lt;/option&gt;
+							&lt;option value=&quot;Karnataka&quot;&gt;Karnataka&lt;/option&gt;
+							&lt;option value=&quot;Kerala&quot;&gt;Kerala&lt;/option&gt;
+							&lt;option value=&quot;Madhya Pradesh&quot;&gt;Madhya Pradesh&lt;/option&gt;
+							&lt;option value=&quot;Maharashtra&quot;&gt;Maharashtra&lt;/option&gt;
+							&lt;option value=&quot;Manipur&quot;&gt;Manipur&lt;/option&gt;
+							&lt;option value=&quot;Meghalaya&quot;&gt;Meghalaya&lt;/option&gt;
+							&lt;option value=&quot;Mizoram&quot;&gt;Mizoram&lt;/option&gt;
+							&lt;option value=&quot;Nagaland&quot;&gt;Nagaland&lt;/option&gt;
+							&lt;option value=&quot;Odisha&quot;&gt;Odisha&lt;/option&gt;
+							&lt;option value=&quot;Punjab&quot;&gt;Punjab&lt;/option&gt;
+							&lt;option value=&quot;Rajasthan&quot;&gt;Rajasthan&lt;/option&gt;
+							&lt;option value=&quot;Sikkim&quot;&gt;Sikkim&lt;/option&gt;
+							&lt;option value=&quot;Tamil Nadu&quot;&gt;Tamil Nadu&lt;/option&gt;
+							&lt;option value=&quot;Telangana&quot;&gt;Telangana&lt;/option&gt;
+							&lt;option value=&quot;Tripura&quot;&gt;Tripura&lt;/option&gt;
+							&lt;option value=&quot;Uttar Pradesh&quot;&gt;Uttar Pradesh&lt;/option&gt;
+							&lt;option value=&quot;Uttarakhand&quot;&gt;Uttarakhand&lt;/option&gt;
+							&lt;option value=&quot;West Bengal&quot;&gt;West Bengal&lt;/option&gt;
+							&lt;/select&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;3.7&lt;/td&gt;
+					&lt;td&gt;Pin Code&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr bgcolor=&quot;#0090b8&quot;&gt;
+					&lt;td colspan=&quot;3&quot;&gt;4. Educational / Qualification Details&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;4.1&lt;/td&gt;
+					&lt;td&gt;Highest Educational Qualification&lt;/td&gt;
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;--Select--&lt;/option&gt;
+							&lt;option&gt;10th&lt;/option&gt;
+							&lt;option&gt;12th&lt;/option&gt;
+							&lt;option&gt;Graduate&lt;/option&gt;
+							&lt;option&gt;Post Graduate&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;4.2&lt;/td&gt;
+					&lt;td&gt;Year of Passing&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr bgcolor=&quot;#0090b8&quot;&gt;
+					&lt;td colspan=&quot;3&quot;&gt;5. Identification Details&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;5.1&lt;/td&gt;
+					&lt;td&gt;Aadhar Card Number&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot; maxlength=&quot;12&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;5.2&lt;/td&gt;
+					&lt;td&gt;Upload Photo&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;file&quot;td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td colspan=&quot;3&quot; align=&quot;center&quot;&gt;
+						&lt;input type=&quot;submit&quot; value=&quot;Submit&quot;/&gt;
+						&lt;input type=&quot;reset&quot; value=&quot;Back&quot;/&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+			&lt;/table&gt;
+		&lt;/form&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 4 ===================== -->
+    <article class="demo-card" id="html-forms-4" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 4</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Full Form</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-forms-4-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/forms/assignment-4.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Complete Job / General Application Form</h2>
+        <p class="demo-desc" id="html-forms-4-text">Build a multi-section application form covering personal details, address, education, and declarations.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/forms/assignment-4.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe
+                class="preview-frame"
+                title="Complete Job / General Application Form Live Preview"
+                loading="lazy"
+                src="solutions/forms/assignment-4.html"
+                allowfullscreen scrolling="auto"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: Source Code Viewer -->
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/forms/assignment-4.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/forms/assignment-4.html" data-code-lang="html"><textarea class="sf-source" hidden>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;HTML — forms Assignment 4&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body leftmargin=&quot;100px&quot; topmargin=&quot;80px&quot;&gt;
+&lt;center&gt;&lt;h3&gt;APPLICATION FORM &lt;/h3&gt;&lt;/center&gt;
+		&lt;form&gt;
+			&lt;fieldset&gt;
+			&lt;legend&gt;Personal  Details&lt;/legend&gt;
+			&lt;table width=&quot;100%&quot; cellpadding=&quot;10px&quot;&gt;				
+				&lt;tr&gt;					
+					&lt;td&gt;Applicant&#39;s full name &lt;/td&gt;
+					&lt;td&gt;
+						&lt;select &gt;
+							&lt;option&gt;--Select --&lt;/option&gt;
+							&lt;option&gt;Mr.&lt;/option&gt;
+							&lt;option&gt;Ms.&lt;/option&gt;
+							&lt;option&gt;Others&lt;/option&gt;
+						&lt;/select&gt;
+						&lt;input type=&quot;text&quot; size=&quot;20&quot;/&gt;
+					&lt;/td&gt;				
+					&lt;td&gt;Care Of &lt;/td&gt;
+					&lt;td&gt;&lt;label&gt;Parents&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;care&quot; checked/&gt;&lt;label&gt;Guardian &lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;care&quot;/&gt;&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;				
+					&lt;td&gt;Father&#39;s Name &lt;/td&gt;
+					&lt;td&gt;
+						&lt;select disabled &gt;
+							&lt;option&gt;Mr.&lt;/option&gt;
+						&lt;/select&gt;
+						&lt;input type=&quot;text&quot; size=&quot;20&quot;/&gt;
+					&lt;/td&gt;	
+					&lt;td&gt;Mother&#39;s Name &lt;/td&gt;
+					&lt;td&gt;
+						&lt;select disabled &gt;
+							&lt;option&gt;Mrs.&lt;/option&gt;
+						&lt;/select&gt;
+						&lt;input type=&quot;text&quot; size=&quot;20&quot;/&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;Gender&lt;/td&gt;
+					&lt;td&gt;
+						&lt;label&gt;Male&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Gender&quot;/&gt;
+						&lt;label&gt;Female &lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Gender&quot;/&gt;
+						&lt;label&gt;Others &lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Gender&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;Date of Birth&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;date&quot;/&gt;
+					&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;			
+					&lt;td&gt;Marital Status&lt;/td&gt;
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;--Select--&lt;/option&gt;
+							&lt;option&gt;Single&lt;/option&gt;
+							&lt;option&gt;Married&lt;/option&gt;
+							&lt;option&gt;Divorced&lt;/option&gt;
+							&lt;option&gt;Widowed&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;
+					&lt;td&gt;Category &lt;/td&gt;
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;--Select--&lt;/option&gt;
+							&lt;option&gt;General&lt;/option&gt;
+							&lt;option&gt;OBC&lt;/option&gt;
+							&lt;option&gt;SC&lt;/option&gt;
+							&lt;option&gt;ST&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;Handicapped &lt;/td&gt;
+					&lt;td&gt;&lt;label&gt;No&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Handicapped&quot; checked/&gt;&lt;label&gt;Yes&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Handicapped&quot;/&gt;&lt;/td&gt;
+		
+					&lt;td&gt;Ex-Serviceman &lt;/td&gt;
+					&lt;td&gt;&lt;label&gt;No&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Serviceman&quot; checked/&gt;&lt;label&gt;Yes&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;Serviceman&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;			
+					&lt;td&gt;EWS &lt;/td&gt;
+					&lt;td&gt;&lt;label&gt;No&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;EWS&quot; checked/&gt;&lt;label&gt;Yes&lt;/label&gt;&lt;input type=&quot;radio&quot; name=&quot;EWS&quot;/&gt;&lt;/td&gt;
+		
+					&lt;td&gt;Religion &lt;/td&gt;
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;--Select--&lt;/option&gt;
+							&lt;option&gt;Hindu&lt;/option&gt;
+							&lt;option&gt;Muslim&lt;/option&gt;
+							&lt;option&gt;Jain&lt;/option&gt;
+							&lt;option&gt;Christianity&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;					
+				&lt;/tr&gt;
+			&lt;/table&gt;
+		&lt;/fieldset&gt;
+		&lt;fieldset&gt;
+			&lt;legend&gt;Contact Details&lt;/legend&gt;
+			&lt;table width=&quot;100%&quot; cellpadding=&quot;10px&quot;&gt;					
+				&lt;tr&gt;
+				
+					&lt;td&gt;Mobile Number&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;tel&quot;/&gt;&lt;/td&gt;		
+					&lt;td&gt;Email ID&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;email&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+			
+					&lt;td&gt;Address Line 1&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;/&gt;&lt;/td&gt;			
+					&lt;td&gt;Address Line 2&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+				
+					&lt;td&gt;City&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;/&gt;&lt;/td&gt;				
+					&lt;td&gt;State&lt;/td&gt;
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;--Select--&lt;/option&gt;
+							&lt;option value=&quot;Andhra Pradesh&quot;&gt;Andhra Pradesh&lt;/option&gt;
+							&lt;option value=&quot;Andaman and Nicobar Islands&quot;&gt;Andaman and Nicobar Islands&lt;/option&gt;
+							&lt;option value=&quot;Arunachal Pradesh&quot;&gt;Arunachal Pradesh&lt;/option&gt;
+							&lt;option value=&quot;Assam&quot;&gt;Assam&lt;/option&gt;
+							&lt;option value=&quot;Bihar&quot;&gt;Bihar&lt;/option&gt;
+							&lt;option value=&quot;Chandigarh&quot;&gt;Chandigarh&lt;/option&gt;
+							&lt;option value=&quot;Chhattisgarh&quot;&gt;Chhattisgarh&lt;/option&gt;
+							&lt;option value=&quot;Dadar and Nagar Haveli&quot;&gt;Dadar and Nagar Haveli&lt;/option&gt;
+							&lt;option value=&quot;Daman and Diu&quot;&gt;Daman and Diu&lt;/option&gt;
+							&lt;option value=&quot;Delhi&quot;&gt;Delhi&lt;/option&gt;
+							&lt;option value=&quot;Lakshadweep&quot;&gt;Lakshadweep&lt;/option&gt;
+							&lt;option value=&quot;Puducherry&quot;&gt;Puducherry&lt;/option&gt;
+							&lt;option value=&quot;Goa&quot;&gt;Goa&lt;/option&gt;
+							&lt;option value=&quot;Gujarat&quot;&gt;Gujarat&lt;/option&gt;
+							&lt;option value=&quot;Haryana&quot;&gt;Haryana&lt;/option&gt;
+							&lt;option value=&quot;Himachal Pradesh&quot;&gt;Himachal Pradesh&lt;/option&gt;
+							&lt;option value=&quot;Jammu and Kashmir&quot;&gt;Jammu and Kashmir&lt;/option&gt;
+							&lt;option value=&quot;Jharkhand&quot;&gt;Jharkhand&lt;/option&gt;
+							&lt;option value=&quot;Karnataka&quot;&gt;Karnataka&lt;/option&gt;
+							&lt;option value=&quot;Kerala&quot;&gt;Kerala&lt;/option&gt;
+							&lt;option value=&quot;Madhya Pradesh&quot;&gt;Madhya Pradesh&lt;/option&gt;
+							&lt;option value=&quot;Maharashtra&quot;&gt;Maharashtra&lt;/option&gt;
+							&lt;option value=&quot;Manipur&quot;&gt;Manipur&lt;/option&gt;
+							&lt;option value=&quot;Meghalaya&quot;&gt;Meghalaya&lt;/option&gt;
+							&lt;option value=&quot;Mizoram&quot;&gt;Mizoram&lt;/option&gt;
+							&lt;option value=&quot;Nagaland&quot;&gt;Nagaland&lt;/option&gt;
+							&lt;option value=&quot;Odisha&quot;&gt;Odisha&lt;/option&gt;
+							&lt;option value=&quot;Punjab&quot;&gt;Punjab&lt;/option&gt;
+							&lt;option value=&quot;Rajasthan&quot;&gt;Rajasthan&lt;/option&gt;
+							&lt;option value=&quot;Sikkim&quot;&gt;Sikkim&lt;/option&gt;
+							&lt;option value=&quot;Tamil Nadu&quot;&gt;Tamil Nadu&lt;/option&gt;
+							&lt;option value=&quot;Telangana&quot;&gt;Telangana&lt;/option&gt;
+							&lt;option value=&quot;Tripura&quot;&gt;Tripura&lt;/option&gt;
+							&lt;option value=&quot;Uttar Pradesh&quot;&gt;Uttar Pradesh&lt;/option&gt;
+							&lt;option value=&quot;Uttarakhand&quot;&gt;Uttarakhand&lt;/option&gt;
+							&lt;option value=&quot;West Bengal&quot;&gt;West Bengal&lt;/option&gt;
+							&lt;/select&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+				
+					&lt;td&gt;Pin Code&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+			&lt;/table&gt;
+		&lt;/fieldset&gt;
+		&lt;fieldset&gt;
+			&lt;legend&gt;Qualification Details&lt;/legend&gt;
+			&lt;table width=&quot;100%&quot; cellpadding=&quot;10px&quot;&gt;		
+				&lt;tr&gt;
+					&lt;th&gt;Sr No.&lt;/th&gt;
+					&lt;th&gt;Qualification&lt;/th&gt;
+					&lt;th&gt;Board/University&lt;/th&gt;
+					&lt;th&gt;Passing Year&lt;/th&gt;
+					&lt;th&gt;Max Marks&lt;/th&gt;
+					&lt;th&gt;Marks Obtain&lt;/th&gt;
+					&lt;th&gt;Percentage&lt;/th&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;1&lt;/td&gt;					
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;--Select--&lt;/option&gt;
+							&lt;option&gt;10th&lt;/option&gt;
+							&lt;option&gt;12th&lt;/option&gt;
+							&lt;option&gt;Graduate&lt;/option&gt;
+							&lt;option&gt;Post Graduate&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;text&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;1990&quot; max=&quot;2022&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;0&quot; max=&quot;10000&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;0&quot; max=&quot;10000&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;0&quot; max=&quot;100&quot;/&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;2&lt;/td&gt;					
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;--Select--&lt;/option&gt;
+							&lt;option&gt;10th&lt;/option&gt;
+							&lt;option&gt;12th&lt;/option&gt;
+							&lt;option&gt;Graduate&lt;/option&gt;
+							&lt;option&gt;Post Graduate&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;text&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;1990&quot; max=&quot;2022&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;0&quot; max=&quot;10000&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;0&quot; max=&quot;10000&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;0&quot; max=&quot;100&quot;/&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;3&lt;/td&gt;					
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;--Select--&lt;/option&gt;
+							&lt;option&gt;10th&lt;/option&gt;
+							&lt;option&gt;12th&lt;/option&gt;
+							&lt;option&gt;Graduate&lt;/option&gt;
+							&lt;option&gt;Post Graduate&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;text&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;1990&quot; max=&quot;2022&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;0&quot; max=&quot;10000&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;0&quot; max=&quot;10000&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;0&quot; max=&quot;100&quot;/&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;
+					&lt;td&gt;4&lt;/td&gt;					
+					&lt;td&gt;
+						&lt;select&gt;
+							&lt;option&gt;--Select--&lt;/option&gt;
+							&lt;option&gt;10th&lt;/option&gt;
+							&lt;option&gt;12th&lt;/option&gt;
+							&lt;option&gt;Graduate&lt;/option&gt;
+							&lt;option&gt;Post Graduate&lt;/option&gt;
+						&lt;/select&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;text&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;1990&quot; max=&quot;2022&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;0&quot; max=&quot;10000&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;0&quot; max=&quot;10000&quot;/&gt;
+					&lt;/td&gt;
+					&lt;td&gt;
+						&lt;input type=&quot;number&quot; min=&quot;0&quot; max=&quot;100&quot;/&gt;
+					&lt;/td&gt;
+				&lt;/tr&gt;
+				
+			&lt;/table&gt;
+		&lt;/fieldset&gt;
+		&lt;fieldset&gt;
+			&lt;legend&gt;Language Knowledge&lt;/legend&gt;
+			&lt;table width=&quot;100%&quot;&gt;
+				&lt;tr&gt;					
+					&lt;td&gt;Language&lt;/td&gt;
+					&lt;td&gt;Reading&lt;/td&gt;
+					&lt;td&gt;Writing&lt;/td&gt;
+					&lt;td&gt;Spoken&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;					
+					&lt;td&gt;Hindi&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;checkbox&quot;/&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;checkbox&quot;/&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;checkbox&quot;/&gt;&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;					
+					&lt;td&gt;English&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;checkbox&quot;/&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;checkbox&quot;/&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;checkbox&quot;/&gt;&lt;/td&gt;					
+				&lt;/tr&gt;
+				&lt;tr&gt;					
+					&lt;td&gt;Urdu&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;checkbox&quot;/&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;checkbox&quot;/&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;checkbox&quot;/&gt;&lt;/td&gt;					
+				&lt;/tr&gt;
+			&lt;/table&gt;
+		&lt;/fieldset&gt;
+		&lt;fieldset&gt;
+			&lt;legend&gt;Identification Details&lt;/legend&gt;
+			&lt;table&gt;
+				&lt;tr&gt;
+					
+					&lt;td&gt;Aadhar Card Number&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot; maxlength=&quot;12&quot;/&gt;&lt;/td&gt;
+					&lt;td&gt;PAN Card Number&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;text&quot; maxlength=&quot;9&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+				&lt;tr&gt;				
+					&lt;td&gt;Upload Photo&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;file&quot;/&gt;&lt;/td&gt;
+					&lt;td&gt;Upload Signature&lt;/td&gt;
+					&lt;td&gt;&lt;input type=&quot;file&quot;/&gt;&lt;/td&gt;
+				&lt;/tr&gt;
+			
+			&lt;/table&gt;
+		&lt;/fieldset&gt;
+		
+		&lt;br/&gt;
+		&lt;center&gt;
+			&lt;input type=&quot;submit&quot; value=&quot;Submit&quot;/&gt;
+			&lt;input type=&quot;reset&quot; value=&quot;Back&quot;/&gt;
+		&lt;/center&gt;
+		&lt;/form&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 5 ===================== -->
+    <article class="demo-card" id="html-forms-5" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 5</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Split Form</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-forms-5-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/forms/assignment-5.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Doctor Appointment Form with Image</h2>
+        <p class="demo-desc" id="html-forms-5-text">Pair a doctor illustration with appointment date, time, query, and appointment type inputs.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/forms/assignment-5.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe
+                class="preview-frame"
+                title="Doctor Appointment Form with Image Live Preview"
+                loading="lazy"
+                src="solutions/forms/assignment-5.html"
+                allowfullscreen scrolling="auto"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: Source Code Viewer -->
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/forms/assignment-5.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/forms/assignment-5.html" data-code-lang="html"><textarea class="sf-source" hidden>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;HTML — forms Assignment 5&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body leftmargin=&quot;100px&quot; topmargin=&quot;80px&quot;&gt;
+&lt;table align=&quot;center&quot; width=&quot;70%&quot; cellpadding=&quot;10px&quot; cellspacing=&quot;0&quot;&gt;
+		
+		&lt;tr&gt;
+			&lt;td rowspan=&quot;10&quot;&gt;&lt;img src=&quot;../../image/doc.webp&quot; align=&quot;left&quot; width=&quot;500px&quot; alt=&quot;Doctor Appointment Form&quot;&gt;&lt;/td&gt;
+			&lt;td colspan=&quot;3&quot;&gt;&lt;h1 align=&quot;center&quot;&gt;Doctor Appointment Form&lt;/h1&gt;&lt;hr color=&quot;red&quot;/&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Appointment Date&lt;/td&gt;
+			&lt;td colspan=&quot;2&quot;&gt;&lt;input type=&quot;date&quot;/&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Appointment Time&lt;/td&gt;
+			&lt;td colspan=&quot;2&quot;&gt;&lt;input type=&quot;time&quot;/&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Name&lt;/td&gt;
+			&lt;td&gt;&lt;input type=&quot;text&quot; placeholder=&quot;First&quot;/&gt;&lt;/td&gt;
+			&lt;td&gt;&lt;input type=&quot;text&quot; placeholder=&quot;Last&quot;/&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Gender&lt;/td&gt;
+			&lt;td colspan=&quot;2&quot;&gt;Male&lt;input type=&quot;radio&quot; name=&quot;gender&quot;/&gt;Female&lt;input type=&quot;radio&quot; name=&quot;gender&quot;/&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Phone&lt;/td&gt;
+			&lt;td colspan=&quot;2&quot;&gt;&lt;input type=&quot;text&quot; maxlength=&quot;10&quot; placeholder=&quot;####&quot;/&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Address&lt;/td&gt;
+			&lt;td&gt;&lt;input type=&quot;text&quot; placeholder=&quot;city&quot;/&gt;&lt;/td&gt;
+			&lt;td&gt;&lt;input type=&quot;text&quot; placeholder=&quot;state&quot;/&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Your Query&lt;/td&gt;
+			&lt;td colspan=&quot;2&quot;&gt;
+				&lt;textarea cols=&quot;40&quot; rows=&quot;4&quot;&gt;&lt;/textarea&gt;
+			&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td valign=&quot;top&quot;&gt;Appointment Type&lt;/td&gt;
+			&lt;td colspan=&quot;2&quot;&gt;
+				Select which appointment type(s) you require&lt;br/&gt;
+				&lt;input type=&quot;checkbox&quot;/&gt; Cervix checkup&lt;br/&gt;
+				&lt;input type=&quot;checkbox&quot;/&gt; Heart checkup&lt;br/&gt;
+				&lt;input type=&quot;checkbox&quot;/&gt; Eye check-up&lt;br/&gt;
+				&lt;input type=&quot;checkbox&quot;/&gt; Hearing Test&lt;br/&gt;
+			&lt;/td&gt;
+			
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;&lt;/td&gt;
+			&lt;td colspan=&quot;2&quot;&gt; 
+				&lt;input type=&quot;submit&quot; value=&quot;Send&quot;/&gt;
+			&lt;/td&gt;
+		&lt;/tr&gt;
+	&lt;/table&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== ASSIGNMENT 6 ===================== -->
+    <article class="demo-card" id="html-forms-6" data-lang="html">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Assignment 6</span>
+            <span class="lang-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="topic-tag">Quiz Form</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('html-forms-6-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/forms/assignment-6.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">Basic Mathematics Question Paper Form</h2>
+        <p class="demo-desc" id="html-forms-6-text">Format an interactive multiple-choice mathematics question paper using HTML form controls.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <!-- 1. TOP: Live Preview -->
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/forms/assignment-6.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe
+                class="preview-frame"
+                title="Basic Mathematics Question Paper Form Live Preview"
+                loading="lazy"
+                src="solutions/forms/assignment-6.html"
+                allowfullscreen scrolling="auto"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. BELOW: Source Code Viewer -->
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/forms/assignment-6.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/forms/assignment-6.html" data-code-lang="html"><textarea class="sf-source" hidden>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;HTML — forms Assignment 6&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body leftmargin=&quot;100px&quot; topmargin=&quot;80px&quot;&gt;
+&lt;h1 align=&quot;center&quot;&gt;Basic Mathematics Question Paper&lt;/h1&gt;
+    
+    &lt;form action=&quot;#&quot;&gt;
+        
+        &lt;h2&gt;Multiple Choice Questions (Choose One)&lt;/h2&gt;
+        
+        &lt;ol&gt;
+            &lt;li&gt;
+                &lt;h4&gt; What is 2&lt;sup&gt;3&lt;/sup&gt; + 4&lt;sub&gt;2&lt;/sub&gt;?&lt;/h4&gt;
+				&lt;ol type=&quot;A&quot;&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question1&quot; value=&quot;option1&quot;&gt; 4 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question1&quot; value=&quot;option1&quot;&gt; 2 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question1&quot; value=&quot;option1&quot;&gt; 6 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question1&quot; value=&quot;option1&quot;&gt; 1 &lt;/li&gt;
+				&lt;/ol&gt;
+            &lt;/li&gt;
+            &lt;li&gt;
+                &lt;h4&gt; What is 5 - 3?&lt;/h4&gt;
+				&lt;ol type=&quot;A&quot;&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question2&quot; value=&quot;option1&quot;&gt; 4 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question2&quot; value=&quot;option1&quot;&gt; 2 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question2&quot; value=&quot;option1&quot;&gt; 6 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question2&quot; value=&quot;option1&quot;&gt; 1 &lt;/li&gt;
+				&lt;/ol&gt;
+            &lt;/li&gt;
+            &lt;li&gt;
+                &lt;h4&gt; What is 6 x 2?&lt;/h4&gt;
+				&lt;ol type=&quot;A&quot;&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question3&quot; value=&quot;option1&quot;&gt; 4 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question3&quot; value=&quot;option1&quot;&gt; 2 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question3&quot; value=&quot;option1&quot;&gt; 6 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question3&quot; value=&quot;option1&quot;&gt; 1 &lt;/li&gt;
+				&lt;/ol&gt;
+				
+            &lt;/li&gt;
+            &lt;li&gt;
+                &lt;h4&gt;What is 10 &#247; 2?&lt;/h4&gt;
+				&lt;ol type=&quot;A&quot;&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question3&quot; value=&quot;option1&quot;&gt; 4 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question3&quot; value=&quot;option1&quot;&gt; 2 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question3&quot; value=&quot;option1&quot;&gt; 6 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question3&quot; value=&quot;option1&quot;&gt; 5 &lt;/li&gt;
+				&lt;/ol&gt;
+            &lt;/li&gt;
+            &lt;li&gt;
+                &lt;h4&gt;
+                     What is √25?
+                &lt;/h4&gt;
+				&lt;ol type=&quot;A&quot;&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question3&quot; value=&quot;option1&quot;&gt; 4 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question3&quot; value=&quot;option1&quot;&gt; 2 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question3&quot; value=&quot;option1&quot;&gt; 6 &lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;radio&quot; name=&quot;question3&quot; value=&quot;option1&quot;&gt; 5 &lt;/li&gt;
+				&lt;/ol&gt;
+            &lt;/li&gt;
+        &lt;/ol&gt;
+        
+        &lt;h2&gt;Select all the correct options.&lt;/h2&gt;
+        
+        &lt;ol start=&quot;6&quot;&gt;
+            &lt;li&gt;
+                &lt;h4&gt;Which of the following are even numbers?&lt;/h4&gt;
+				&lt;ol type=&quot;A&quot;&gt;
+					&lt;li&gt;&lt;input type=&quot;checkbox&quot;  value=&quot;2&quot;&gt; 2&lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;checkbox&quot;  value=&quot;3&quot;&gt; 3&lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;checkbox&quot;  value=&quot;4&quot;&gt; 4&lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;checkbox&quot;  value=&quot;5&quot;&gt; 5&lt;/li&gt;
+				&lt;/ol&gt;
+            &lt;/li&gt;
+			 &lt;li&gt;
+                &lt;h4&gt;Which of the following are Prime numbers?&lt;/h4&gt;
+				&lt;ol type=&quot;A&quot;&gt;
+					&lt;li&gt;&lt;input type=&quot;checkbox&quot; value=&quot;2&quot;&gt; 2&lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;checkbox&quot; value=&quot;13&quot;&gt; 13&lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;checkbox&quot; value=&quot;43&quot;&gt; 43&lt;/li&gt;
+					&lt;li&gt;&lt;input type=&quot;checkbox&quot; value=&quot;52&quot;&gt; 52&lt;/li&gt;
+				&lt;/ol&gt;
+            &lt;/li&gt;
+        &lt;/ol&gt;
+        
+        &lt;h2&gt;Short Answer Questions&lt;/h2&gt;
+        
+        &lt;ol start=&quot;8&quot;&gt;
+            &lt;li&gt;
+                &lt;label&gt;What is the value of π (pi)?&lt;/label&gt;
+                &lt;input type=&quot;text&quot; name=&quot;question7_answer&quot;&gt;
+            &lt;/li&gt;
+            &lt;li&gt;
+                &lt;label&gt;What is the area of a rectangle with length 5 cm and width 3 cm?&lt;/label&gt;
+                &lt;input type=&quot;text&quot; name=&quot;question8_answer&quot;&gt;
+            &lt;/li&gt;
+            &lt;li&gt;
+                &lt;label&gt;Calculate the value of 3&lt;sup&gt;4&lt;/sup&gt;.&lt;/label&gt;
+                &lt;input type=&quot;text&quot; name=&quot;question9_answer&quot;&gt;
+            &lt;/li&gt;
+            &lt;li&gt;
+                &lt;label&gt;What is the sum of angles in a triangle?&lt;/label&gt;
+                &lt;input type=&quot;text&quot; name=&quot;question10_answer&quot;&gt;
+            &lt;/li&gt;
+        &lt;/ol&gt;
+        &lt;p align=&quot;center&quot;&gt;
+        &lt;input type=&quot;submit&quot; value=&quot;Submit&quot;&gt;
+        &lt;/p&gt;
+    &lt;/form&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- Fullscreen Live Preview Modal -->
+  <div class="preview-modal" id="previewModal" onclick="closePreviewModal()">
+    <div class="preview-modal-dialog" onclick="event.stopPropagation()">
+      <div class="preview-modal-header">
+        <div class="preview-modal-title">
+          <i class="fa-solid fa-play" style="color: var(--lang-accent);"></i>
+          <span id="previewModalTitle">Live Preview</span>
+        </div>
+        <button type="button" class="preview-modal-close" onclick="closePreviewModal()" title="Close preview">&times;</button>
+      </div>
+      <iframe
+        id="previewModalFrame"
+        class="preview-modal-frame"
+        title="Fullscreen Live Preview"
+        src="about:blank"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </div>
+
+  <div class="toast" id="toastNotice">
+    <i class="fa-solid fa-check-circle"></i>
+    <span>Copied to clipboard!</span>
+  </div>
+
+  <!-- Dedicated reusable scripts -->
+  <script src="../../js/preview/preview-pages.js"></script>
+  <script src="../../js/preview/code-viewer.js"></script>
+</body>
+</html>
