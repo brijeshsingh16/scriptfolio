@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D3D6C7BB8M"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-D3D6C7BB8M');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript — Methods</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="../../images/icon/logo.png">
+  <link rel="stylesheet" href="../../css/preview/lang-themes.css">
+  <link rel="stylesheet" href="../../css/preview/preview-pages.css">
+  <link rel="stylesheet" href="../../css/preview/code-viewer.css">
+</head>
+<body data-lang="javascript">
+
+  <header class="page-header">
+    <div class="header-info">
+      <div class="header-title-row">
+        <div class="header-icon-box">
+          <i class="fa-brands fa-js"></i>
+        </div>
+        <div>
+          <h1>JavaScript: Methods</h1>
+          <p>Dialog, window, document, console, evaluation, and marquee methods with live previews on top and built-in source code directly below.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-meta">
+      <span class="header-badge header-badge--lang">
+        <span class="lang-dot"></span>
+        <span>JavaScript</span>
+      </span>
+      <span class="header-badge">
+        <i class="fa-solid fa-layer-group"></i>
+        <span id="totalDemosCount">0 Solutions</span>
+      </span>
+    </div>
+  </header>
+
+  <main class="demos-container" id="demosContainer">
+
+    <!-- ===================== METHOD 1: alert() ===================== -->
+    <article class="demo-card" id="js-mt-alert" data-lang="javascript">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Method 1</span>
+            <span class="lang-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="topic-tag">Dialog Method</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('js-mt-alert-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/methods/alert.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">alert() — Display Alert Box</h2>
+        <p class="demo-desc" id="js-mt-alert-text">Shows a modal dialog with a message and an OK button to notify the user.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/methods/alert.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe class="preview-frame" title="alert() — Display Alert Box Live Preview" loading="lazy" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="solutions/methods/alert.html" allowfullscreen scrolling="auto"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/methods/alert.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/methods/alert.html" data-code-lang="javascript"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;JS — alert()&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;center&gt;
+    &lt;h3 align=&quot;center&quot;&gt;alert() Method&lt;/h3&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Alert&quot; onclick=&quot;alert(&#39;Welcome to ScriptFolio&#39;)&quot;/&gt;
+  &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== METHOD 2: confirm() ===================== -->
+    <article class="demo-card" id="js-mt-confirm" data-lang="javascript">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Method 2</span>
+            <span class="lang-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="topic-tag">Dialog Method</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('js-mt-confirm-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/methods/confirm.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">confirm() — OK / Cancel Confirmation</h2>
+        <p class="demo-desc" id="js-mt-confirm-text">Displays a confirmation dialog with OK and Cancel buttons, returning true or false.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/methods/confirm.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe class="preview-frame" title="confirm() — OK / Cancel Confirmation Live Preview" loading="lazy" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="solutions/methods/confirm.html" allowfullscreen scrolling="auto"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/methods/confirm.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/methods/confirm.html" data-code-lang="javascript"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;JS — confirm()&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;center&gt;
+    &lt;h3 align=&quot;center&quot;&gt;confirm() Method&lt;/h3&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Confirm&quot; onclick=&quot;confirm(&#39;Do you want to continue?&#39;)&quot;/&gt;
+  &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== METHOD 3: prompt() ===================== -->
+    <article class="demo-card" id="js-mt-prompt" data-lang="javascript">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Method 3</span>
+            <span class="lang-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="topic-tag">Dialog Method</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('js-mt-prompt-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/methods/prompt.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">prompt() — User Input Dialog</h2>
+        <p class="demo-desc" id="js-mt-prompt-text">Opens a dialog box prompting the user to type text and returns the entered string (or null if cancelled).</p>
+      </div>
+
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/methods/prompt.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe class="preview-frame" title="prompt() — User Input Dialog Live Preview" loading="lazy" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="solutions/methods/prompt.html" allowfullscreen scrolling="auto"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/methods/prompt.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/methods/prompt.html" data-code-lang="javascript"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;JS — prompt()&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;center&gt;
+    &lt;h3 align=&quot;center&quot;&gt;prompt() Method&lt;/h3&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Prompt&quot; onclick=&quot;prompt(&#39;Enter your name:&#39;)&quot;/&gt;
+  &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== METHOD 4: open() ===================== -->
+    <article class="demo-card" id="js-mt-open" data-lang="javascript">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Method 4</span>
+            <span class="lang-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="topic-tag">Window Method</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('js-mt-open-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/methods/open.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">window.open() — Open New Window / Tab</h2>
+        <p class="demo-desc" id="js-mt-open-text">Opens a new browser tab or popup window and returns a reference to it so you can write to or close it.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/methods/open.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe class="preview-frame" title="window.open() — Open New Window / Tab Live Preview" loading="lazy" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="solutions/methods/open.html" allowfullscreen scrolling="auto"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/methods/open.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/methods/open.html" data-code-lang="javascript"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;JS — window.open()&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;center&gt;
+    &lt;h3 align=&quot;center&quot;&gt;open() Method&lt;/h3&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Open Window&quot; onclick=&quot;window.open(&#39;https://scriptfolio-code.vercel.app/&#39;, &#39;&#39;, &#39;width=400,height=300&#39;)&quot;/&gt;
+  &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== METHOD 5: close() ===================== -->
+    <article class="demo-card" id="js-mt-close" data-lang="javascript">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Method 5</span>
+            <span class="lang-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="topic-tag">Window Method</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('js-mt-close-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/methods/close.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">window.close() — Close Opened Window</h2>
+        <p class="demo-desc" id="js-mt-close-text">Closes a window that was opened by JavaScript (browsers block closing tabs not opened via script).</p>
+      </div>
+
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/methods/close.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe class="preview-frame" title="window.close() — Close Opened Window Live Preview" loading="lazy" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="solutions/methods/close.html" allowfullscreen scrolling="auto"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/methods/close.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/methods/close.html" data-code-lang="javascript"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;JS — window.close()&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;center&gt;
+    &lt;h3 align=&quot;center&quot;&gt;close() Method&lt;/h3&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Open Window&quot; onclick=&quot;w = window.open(&#39;&#39;, &#39;&#39;, &#39;width=300,height=200&#39;); w.document.write(&#39;Demo Window&#39;);&quot;/&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Close Window&quot; onclick=&quot;w.close()&quot;/&gt;
+  &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== METHOD 6: window.print() ===================== -->
+    <article class="demo-card" id="js-mt-print" data-lang="javascript">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Method 6</span>
+            <span class="lang-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="topic-tag">Window Method</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('js-mt-print-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/methods/print.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">window.print() — Print Current Page</h2>
+        <p class="demo-desc" id="js-mt-print-text">Opens the browser's native print dialog for the current document or frame.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/methods/print.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe class="preview-frame" title="window.print() — Print Current Page Live Preview" loading="lazy" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="solutions/methods/print.html" allowfullscreen scrolling="auto"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/methods/print.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/methods/print.html" data-code-lang="javascript"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;JS — window.print()&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;center&gt;
+    &lt;h3 align=&quot;center&quot;&gt;window.print() Method&lt;/h3&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Print Page&quot; onclick=&quot;window.print()&quot;/&gt;
+  &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== METHOD 7: document.write() ===================== -->
+    <article class="demo-card" id="js-mt-document-write" data-lang="javascript">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Method 7</span>
+            <span class="lang-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="topic-tag">Document Method</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('js-mt-document-write-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/methods/document-write.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">document.write() — Write Directly to Document</h2>
+        <p class="demo-desc" id="js-mt-document-write-text">Writes HTML directly into a document stream. When called after page load, it replaces the entire document content.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/methods/document-write.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe class="preview-frame" title="document.write() — Write Directly to Document Live Preview" loading="lazy" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="solutions/methods/document-write.html" allowfullscreen scrolling="auto"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/methods/document-write.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/methods/document-write.html" data-code-lang="javascript"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;JS — document.write()&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;center&gt;
+    &lt;h3 align=&quot;center&quot;&gt;document.write() Method&lt;/h3&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Document Write&quot; onclick=&quot;document.write(&#39;&lt;h2&gt;Welcome to ScriptFolio&lt;/h2&gt;&#39;)&quot;/&gt;
+  &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== METHOD 8: console.log() ===================== -->
+    <article class="demo-card" id="js-mt-console-log" data-lang="javascript">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Method 8</span>
+            <span class="lang-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="topic-tag">Console Method</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('js-mt-console-log-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/methods/console-log.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">console.log() — Log Output to Console</h2>
+        <p class="demo-desc" id="js-mt-console-log-text">Prints values, objects, or debugging messages to the browser DevTools Console (mirrored below for quick viewing).</p>
+      </div>
+
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/methods/console-log.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe class="preview-frame" title="console.log() — Log Output to Console Live Preview" loading="lazy" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="solutions/methods/console-log.html" allowfullscreen scrolling="auto"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/methods/console-log.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/methods/console-log.html" data-code-lang="javascript"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;JS — console.log()&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;center&gt;
+    &lt;h3 align=&quot;center&quot;&gt;console.log() Method&lt;/h3&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Console Log&quot; onclick=&quot;console.log(&#39;Welcome to ScriptFolio&#39;)&quot;/&gt;
+    &lt;p&gt;Open DevTools Console (F12) to view output.&lt;/p&gt;
+  &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== METHOD 9: eval() ===================== -->
+    <article class="demo-card" id="js-mt-eval" data-lang="javascript">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Method 9</span>
+            <span class="lang-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="topic-tag">Global Method</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('js-mt-eval-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/methods/eval.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">eval() — Evaluate JS Expression String</h2>
+        <p class="demo-desc" id="js-mt-eval-text">Evaluates a string as JavaScript code and returns the result. Avoid using eval() on untrusted user input in real apps.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/methods/eval.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe class="preview-frame" title="eval() — Evaluate JS Expression String Live Preview" loading="lazy" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="solutions/methods/eval.html" allowfullscreen scrolling="auto"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/methods/eval.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/methods/eval.html" data-code-lang="javascript"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;JS — eval()&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;center&gt;
+    &lt;h3 align=&quot;center&quot;&gt;eval() Method&lt;/h3&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Eval 10 + 20&quot; onclick=&quot;alert(eval(&#39;10 + 20&#39;))&quot;/&gt;
+  &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== METHOD 10: start() ===================== -->
+    <article class="demo-card" id="js-mt-start" data-lang="javascript">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Method 10</span>
+            <span class="lang-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="topic-tag">Marquee Method</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('js-mt-start-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/methods/start.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">start() — Start Scrolling Marquee</h2>
+        <p class="demo-desc" id="js-mt-start-text">Classic DOM marquee method that starts or resumes scrolling text. Pair it with stop() to pause and resume.</p>
+      </div>
+
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/methods/start.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe class="preview-frame" title="start() — Start Scrolling Marquee Live Preview" loading="lazy" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="solutions/methods/start.html" allowfullscreen scrolling="auto"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/methods/start.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/methods/start.html" data-code-lang="javascript"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;JS — start()&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;center&gt;
+    &lt;h3 align=&quot;center&quot;&gt;start() Method&lt;/h3&gt;
+    &lt;marquee id=&quot;mq&quot; onmouseover=&quot;stop()&quot; onmouseout=&quot;start()&quot;&gt;Welcome to ScriptFolio&lt;/marquee&gt;&lt;br/&gt;&lt;br/&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Start&quot; onclick=&quot;document.getElementById(&#39;mq&#39;).start()&quot;/&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Stop&quot; onclick=&quot;document.getElementById(&#39;mq&#39;).stop()&quot;/&gt;
+  &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- ===================== METHOD 11: stop() ===================== -->
+    <article class="demo-card" id="js-mt-stop" data-lang="javascript">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Method 11</span>
+            <span class="lang-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="topic-tag">Marquee / Window Method</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('js-mt-stop-text', this)" title="Copy description">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Prompt</span>
+            </button>
+            <a href="solutions/methods/stop.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Output</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="demo-title">stop() — Stop Scrolling Marquee</h2>
+        <p class="demo-desc" id="js-mt-stop-text">Stops a scrolling marquee with element.stop() (and note: window.stop() halts pending page resource loading).</p>
+      </div>
+
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/methods/stop.html</span>
+            </div>
+            <div class="preview-controls">
+              <div class="ctrl-group">
+                <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+                <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stage" data-viewport="desktop">
+            <div class="preview-frame-wrap is-auto" data-size="auto">
+              <iframe class="preview-frame" title="stop() — Stop Scrolling Marquee Live Preview" loading="lazy" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="solutions/methods/stop.html" allowfullscreen scrolling="auto"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/methods/stop.html" target="_blank" rel="noopener noreferrer" class="embed-link">
+                <span>Open File</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>Hide Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="embed-body">
+            <div class="code-viewer" data-code-src="solutions/methods/stop.html" data-code-lang="javascript"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;JS — stop()&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;center&gt;
+    &lt;h3 align=&quot;center&quot;&gt;stop() Method&lt;/h3&gt;
+    &lt;marquee id=&quot;mq&quot; onmouseover=&quot;stop()&quot; onmouseout=&quot;start()&quot;&gt;Welcome to ScriptFolio&lt;/marquee&gt;&lt;br/&gt;&lt;br/&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Stop&quot; onclick=&quot;document.getElementById(&#39;mq&#39;).stop()&quot;/&gt;
+    &lt;input type=&quot;button&quot; value=&quot;Start&quot; onclick=&quot;document.getElementById(&#39;mq&#39;).start()&quot;/&gt;
+  &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+  </main>
+
+  <div class="preview-modal" id="previewModal" onclick="closePreviewModal()">
+    <div class="preview-modal-dialog" onclick="event.stopPropagation()">
+      <div class="preview-modal-header">
+        <div class="preview-modal-title">
+          <i class="fa-solid fa-play" style="color: var(--lang-accent);"></i>
+          <span id="previewModalTitle">Live Preview</span>
+        </div>
+        <button type="button" class="preview-modal-close" onclick="closePreviewModal()" title="Close preview">&times;</button>
+      </div>
+      <iframe id="previewModalFrame" class="preview-modal-frame" title="Fullscreen Live Preview" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="about:blank" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="toast" id="toastNotice">
+    <i class="fa-solid fa-check-circle"></i>
+    <span>Copied to clipboard!</span>
+  </div>
+
+  <script src="../../js/preview/preview-pages.js"></script>
+  <script src="../../js/preview/code-viewer.js"></script>
+</body>
+</html>

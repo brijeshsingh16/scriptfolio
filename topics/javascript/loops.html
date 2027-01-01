@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D3D6C7BB8M"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-D3D6C7BB8M');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript — Loops &amp; Dynamic HTML</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../images/icon/logo.png">
+  <link rel="stylesheet" href="../../css/preview/lang-themes.css">
+  <link rel="stylesheet" href="../../css/preview/preview-pages.css">
+  <link rel="stylesheet" href="../../css/preview/code-viewer.css">
+</head>
+<body data-lang="javascript">
+  <header class="page-header">
+    <div class="header-info"><div class="header-title-row">
+      <div class="header-icon-box"><i class="fa-brands fa-js"></i></div>
+      <div><h1>JavaScript: Loops &amp; Dynamic HTML</h1><p>Generate tables and dropdown options dynamically with JavaScript for loops and document.write().</p></div>
+    </div></div>
+    <div class="header-meta">
+      <span class="header-badge header-badge--lang"><span class="lang-dot"></span><span>JavaScript</span></span>
+      <span class="header-badge"><i class="fa-solid fa-layer-group"></i><span id="totalDemosCount">0 Solutions</span></span>
+    </div>
+  </header>
+  <main class="demos-container" id="demosContainer">
+    <article class="demo-card" id="js-loop-1" data-lang="javascript">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Solution 1</span>
+            <span class="lang-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="topic-tag">for Loop</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('js-loop-1-text', this)" title="Copy description"><i class="fa-regular fa-copy"></i><span>Copy Prompt</span></button>
+            <a href="solutions/loops/student-table-loop.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab"><i class="fa-solid fa-arrow-up-right-from-square"></i><span>Open Output</span></a>
+          </div>
+        </div>
+        <h2 class="demo-title">20-Row Student Table Using Loop</h2>
+        <p class="demo-desc" id="js-loop-1-text">Use a JavaScript for loop with document.write() to generate a 20-row student entry table.</p>
+      </div>
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/loops/student-table-loop.html</span>
+            </div>
+            <div class="preview-controls"><div class="ctrl-group">
+              <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+              <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+            </div></div>
+          </div>
+          <div class="preview-stage" data-viewport="desktop"><div class="preview-frame-wrap is-auto" data-size="auto">
+            <iframe class="preview-frame" title="20-Row Student Table Using Loop Live Preview" loading="lazy" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="solutions/loops/student-table-loop.html" allowfullscreen scrolling="auto"></iframe>
+          </div></div>
+        </section>
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/loops/student-table-loop.html" target="_blank" rel="noopener noreferrer" class="embed-link"><span>Open File</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true"><i class="fa-solid fa-chevron-down"></i><span>Hide Code</span></button>
+            </div>
+          </div>
+          <div class="embed-body"><div class="code-viewer" data-code-src="solutions/loops/student-table-loop.html" data-code-lang="javascript"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Student Table Using Loop&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;center&gt;
+    &lt;h2 align=&quot;center&quot;&gt;Student Entry Table (Using Loop)&lt;/h2&gt;
+    &lt;table class=&quot;table&quot; border=&quot;1&quot; cellpadding=&quot;6&quot; cellspacing=&quot;0&quot;&gt;
+      &lt;tr&gt;
+        &lt;th&gt;S.n.&lt;/th&gt;
+        &lt;th&gt;Student Name&lt;/th&gt;
+        &lt;th&gt;Date of Birth&lt;/th&gt;
+        &lt;th&gt;Mobile Number&lt;/th&gt;
+        &lt;th&gt;Email ID&lt;/th&gt;
+      &lt;/tr&gt;
+      &lt;script&gt;
+        for (var a = 1; a &lt;= 20; a++) {
+          document.write(&quot;&lt;tr&gt;&lt;td&gt;&quot; + a + &quot;&lt;/td&gt;&lt;td&gt;&lt;input type=&#39;text&#39;&gt;&lt;/td&gt;&lt;td&gt;&lt;input type=&#39;date&#39;&gt;&lt;/td&gt;&lt;td&gt;&lt;input type=&#39;text&#39;&gt;&lt;/td&gt;&lt;td&gt;&lt;input type=&#39;email&#39;&gt;&lt;/td&gt;&lt;/tr&gt;&quot;);
+        }
+      &lt;/script&gt;
+    &lt;/table&gt;
+  &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+        </section>
+      </div>
+    </article>
+    <article class="demo-card" id="js-loop-2" data-lang="javascript">
+      <div class="demo-card-header">
+        <div class="demo-meta-bar">
+          <div class="demo-pill-group">
+            <span class="demo-num">Solution 2</span>
+            <span class="lang-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="topic-tag">Select Dropdown</span>
+          </div>
+          <div class="demo-header-actions">
+            <button type="button" class="copy-btn" onclick="copyPrompt('js-loop-2-text', this)" title="Copy description"><i class="fa-regular fa-copy"></i><span>Copy Prompt</span></button>
+            <a href="solutions/loops/date-dropdown-loop.html" target="_blank" rel="noopener noreferrer" class="demo-action-btn" title="Open full output in new tab"><i class="fa-solid fa-arrow-up-right-from-square"></i><span>Open Output</span></a>
+          </div>
+        </div>
+        <h2 class="demo-title">Date, Month &amp; Year Dropdowns Using Loop</h2>
+        <p class="demo-desc" id="js-loop-2-text">Populate day (01-31), month (01-12), and year (2021-1990) select dropdowns using JavaScript for loops.</p>
+      </div>
+      <div class="demo-card-body">
+        <section class="preview-section" aria-label="Live preview">
+          <div class="preview-bar">
+            <div class="preview-bar-left">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="section-kicker"><i class="fa-solid fa-play"></i> Live Preview</span>
+              <span class="preview-source-tag">solutions/loops/date-dropdown-loop.html</span>
+            </div>
+            <div class="preview-controls"><div class="ctrl-group">
+              <button type="button" class="ctrl-btn" onclick="reloadPreview(this)" title="Reload preview"><i class="fa-solid fa-rotate-right"></i></button>
+              <button type="button" class="ctrl-btn" onclick="openPreviewModal(this)" title="Fullscreen preview"><i class="fa-solid fa-expand"></i></button>
+            </div></div>
+          </div>
+          <div class="preview-stage" data-viewport="desktop"><div class="preview-frame-wrap is-auto" data-size="auto">
+            <iframe class="preview-frame" title="Date, Month &amp; Year Dropdowns Using Loop Live Preview" loading="lazy" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="solutions/loops/date-dropdown-loop.html" allowfullscreen scrolling="auto"></iframe>
+          </div></div>
+        </section>
+        <section class="embed-section" aria-label="Source code">
+          <div class="embed-bar">
+            <div class="embed-bar-left">
+              <span class="section-kicker"><i class="fa-solid fa-code"></i> Source Code</span>
+              <span class="embed-provider"><i class="fa-solid fa-bolt"></i> Built-in Viewer</span>
+            </div>
+            <div class="embed-bar-right">
+              <a href="solutions/loops/date-dropdown-loop.html" target="_blank" rel="noopener noreferrer" class="embed-link"><span>Open File</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <button type="button" class="embed-toggle-btn" onclick="toggleEmbed(this)" aria-expanded="true"><i class="fa-solid fa-chevron-down"></i><span>Hide Code</span></button>
+            </div>
+          </div>
+          <div class="embed-body"><div class="code-viewer" data-code-src="solutions/loops/date-dropdown-loop.html" data-code-lang="javascript"><textarea class="sf-source" hidden>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Date, Month &amp;amp; Year Dropdown&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;center&gt;
+    &lt;h2 align=&quot;center&quot;&gt;Select Date of Birth (Using Loop)&lt;/h2&gt;
+    Select Day:
+    &lt;select&gt;
+      &lt;option&gt;--Select Date--&lt;/option&gt;
+      &lt;script&gt;
+        for (var a = 1; a &lt;= 31; a++) {
+          if (a &lt; 10) {
+            document.write(&quot;&lt;option&gt;0&quot; + a + &quot;&lt;/option&gt;&quot;);
+          } else {
+            document.write(&quot;&lt;option&gt;&quot; + a + &quot;&lt;/option&gt;&quot;);
+          }
+        }
+      &lt;/script&gt;
+    &lt;/select&gt;
+    &lt;select&gt;
+      &lt;option&gt;--Select Month--&lt;/option&gt;
+      &lt;script&gt;
+        for (var a = 1; a &lt;= 12; a++) {
+          if (a &lt; 10) {
+            document.write(&quot;&lt;option&gt;0&quot; + a + &quot;&lt;/option&gt;&quot;);
+          } else {
+            document.write(&quot;&lt;option&gt;&quot; + a + &quot;&lt;/option&gt;&quot;);
+          }
+        }
+      &lt;/script&gt;
+    &lt;/select&gt;
+    &lt;select&gt;
+      &lt;option&gt;--Select Year--&lt;/option&gt;
+      &lt;script&gt;
+        for (var a = 2021; a &gt;= 1990; a--) {
+          document.write(&quot;&lt;option&gt;&quot; + a + &quot;&lt;/option&gt;&quot;);
+        }
+      &lt;/script&gt;
+    &lt;/select&gt;
+  &lt;/center&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+        </section>
+      </div>
+    </article>
+  </main>
+  <div class="preview-modal" id="previewModal" onclick="closePreviewModal()">
+    <div class="preview-modal-dialog" onclick="event.stopPropagation()">
+      <div class="preview-modal-header">
+        <div class="preview-modal-title"><i class="fa-solid fa-play" style="color: var(--lang-accent);"></i><span id="previewModalTitle">Live Preview</span></div>
+        <button type="button" class="preview-modal-close" onclick="closePreviewModal()" title="Close preview">&times;</button>
+      </div>
+      <iframe id="previewModalFrame" class="preview-modal-frame" title="Fullscreen Live Preview" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" src="about:blank" allowfullscreen></iframe>
+    </div>
+  </div>
+  <div class="toast" id="toastNotice"><i class="fa-solid fa-check-circle"></i><span>Copied to clipboard!</span></div>
+  <script src="../../js/preview/preview-pages.js"></script>
+  <script src="../../js/preview/code-viewer.js"></script>
+</body>
+</html>
